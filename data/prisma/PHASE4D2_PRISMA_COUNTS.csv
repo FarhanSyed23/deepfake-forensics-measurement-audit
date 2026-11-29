@@ -1,0 +1,52 @@
+count_id,arm,prisma_stage,count,provenance_source,note
+C01,Database: Scopus,Records identified,1268,searches/phase2/formal_corpus/final_corpus/FINAL_SEARCH_AND_SCREENING_ACCOUNTING.md §1.1–§1.4,"Unique Scopus records (EIDs), P ∪ T1–T5"
+C02,Database: Scopus,Records removed before screening: marked ineligible by automated rule (mechanical flags),253,searches/phase2/formal_corpus/final_corpus/FINAL_SEARCH_AND_SCREENING_ACCOUNTING.md §1.1–§1.4,proceedings-volume records 126; secondary sources 67; audio-only 36; text-only 15; non-primary document types 5; generation-only 4
+C03,Database: Scopus,Records screened (title/abstract),1015,searches/phase2/formal_corpus/final_corpus/FINAL_SEARCH_AND_SCREENING_ACCOUNTING.md §1.1–§1.4,
+C04,Database: Scopus,Records excluded at title/abstract,681,searches/phase2/formal_corpus/final_corpus/FINAL_SEARCH_AND_SCREENING_ACCOUNTING.md §1.1–§1.4,
+C05,Database: Scopus,Reports sought for retrieval,334,searches/phase2/formal_corpus/final_corpus/FINAL_SEARCH_AND_SCREENING_ACCOUNTING.md §1.1–§1.4,
+C06,Database: Scopus,Reports not retrieved,42,searches/phase2/formal_corpus/final_corpus/FINAL_SEARCH_AND_SCREENING_ACCOUNTING.md §1.1–§1.4,no entitlement 18; paywalled 10; access closed by author resource decision 10; blocked 4
+C07,Database: Scopus,Reports assessed for eligibility (full text),292,searches/phase2/formal_corpus/final_corpus/FINAL_SEARCH_AND_SCREENING_ACCOUNTING.md §1.1–§1.4,
+C08,Database: Scopus,Reports excluded at full text,78,searches/phase2/formal_corpus/phase2e4_overall_corpus_reconciliation/REVISED_CORPUS_ACCOUNTING.csv (summary row SCOPUS / B),
+C09,Database: Scopus,Reports included,214,searches/phase2/formal_corpus/phase2e4_overall_corpus_reconciliation/REVISED_CORPUS_ACCOUNTING.csv (summary row SCOPUS / A),
+C10,Database: supplemental,Records identified (matching the concept),1471,searches/phase2/formal_corpus/final_corpus/FINAL_SEARCH_AND_SCREENING_ACCOUNTING.md §2.1–§2.3,IEEE Xplore 923; ACM DL 279; ScienceDirect 111; SpringerLink 158
+C11,Database: supplemental,"Records with concept match undetermined (no abstract), held",127,searches/phase2/formal_corpus/final_corpus/FINAL_SEARCH_AND_SCREENING_ACCOUNTING.md §2.1–§2.3,"SpringerLink; resolved in Phase 2D-1R, none admitted without a match"
+C12,Database: supplemental,Records removed before screening: duplicates of Scopus,780,searches/phase2/formal_corpus/final_corpus/FINAL_SEARCH_AND_SCREENING_ACCOUNTING.md §2.1–§2.3,DOI 779; title 1
+C13,Database: supplemental,Records removed before screening: first published after the cutoff,5,searches/phase2/formal_corpus/final_corpus/FINAL_SEARCH_AND_SCREENING_ACCOUNTING.md §2.1–§2.3,4 + SUPP-0775
+C14,Database: supplemental,Records removed before screening: not matching the concept after abstract resolution,107,searches/phase2/formal_corpus/final_corpus/FINAL_SEARCH_AND_SCREENING_ACCOUNTING.md §2.1–§2.3,106 + 1 held possible Scopus duplicate resolved as new and non-matching
+C15,Database: supplemental,Records removed before screening: non-article containers,15,searches/phase2/formal_corpus/final_corpus/FINAL_SEARCH_AND_SCREENING_ACCOUNTING.md §2.1–§2.3,
+C16,Database: supplemental,Records removed before screening: internal duplicate,1,searches/phase2/formal_corpus/final_corpus/FINAL_SEARCH_AND_SCREENING_ACCOUNTING.md §2.1–§2.3,
+C17,Database: supplemental,Records screened (title/abstract),690,searches/phase2/formal_corpus/final_corpus/FINAL_SEARCH_AND_SCREENING_ACCOUNTING.md §2.1–§2.3,"1,471 + 127 − 780 − 5 − 107 − 15 − 1 = 690"
+C18,Database: supplemental,Records excluded at title/abstract,616,searches/phase2/formal_corpus/final_corpus/FINAL_SEARCH_AND_SCREENING_ACCOUNTING.md §2.1–§2.3,
+C19,Database: supplemental,Reports sought for retrieval,74,searches/phase2/formal_corpus/final_corpus/FINAL_SEARCH_AND_SCREENING_ACCOUNTING.md §2.1–§2.3,
+C20,Database: supplemental,Reports not retrieved,1,searches/phase2/formal_corpus/final_corpus/FINAL_SEARCH_AND_SCREENING_ACCOUNTING.md §2.1–§2.3,"SpringerLink record, title/abstract include"
+C21,Database: supplemental,Reports assessed for eligibility (full text),73,searches/phase2/formal_corpus/final_corpus/FINAL_SEARCH_AND_SCREENING_ACCOUNTING.md §2.1–§2.3,
+C22,Database: supplemental,Reports excluded at full text,32,searches/phase2/formal_corpus/phase2e4_overall_corpus_reconciliation/REVISED_CORPUS_ACCOUNTING.csv (summary row SUPPLEMENTAL / B),
+C23,Database: supplemental,Reports included,41,searches/phase2/formal_corpus/phase2e4_overall_corpus_reconciliation/REVISED_CORPUS_ACCOUNTING.csv (summary row SUPPLEMENTAL / A),
+C24,Database arm (total),Records screened (title/abstract),1705,"searches/phase2/formal_corpus/final_corpus/FINAL_SEARCH_AND_SCREENING_ACCOUNTING.md §1.2, §2.2",
+C25,Database arm (total),Reports sought for retrieval,408,searches/phase2/formal_corpus/phase2e4_overall_corpus_reconciliation/REVISED_CORPUS_ACCOUNTING.csv,
+C26,Database arm (total),Reports not retrieved,43,searches/phase2/formal_corpus/phase2e4_overall_corpus_reconciliation/REVISED_CORPUS_ACCOUNTING.csv,
+C27,Database arm (total),Reports assessed,365,searches/phase2/formal_corpus/phase2e4_overall_corpus_reconciliation/REVISED_CORPUS_ACCOUNTING.csv,
+C28,Database arm (total),Reports excluded at full text,110,searches/phase2/formal_corpus/phase2e4_overall_corpus_reconciliation/REVISED_CORPUS_ACCOUNTING.csv,
+C29,Database arm (total),Reports included,255,searches/phase2/formal_corpus/phase2e4_overall_corpus_reconciliation/REVISED_CORPUS_ACCOUNTING.csv,
+C30,Database arm (total),Same-study second report (not a separate study),1,searches/phase2/formal_corpus/phase2e4_overall_corpus_reconciliation/REVISED_CORPUS_ACCOUNTING.csv,DFM-0237 reported in two archival publications
+C31,Database arm (total),Studies included,254,searches/phase2/formal_corpus/phase2e4_overall_corpus_reconciliation/REVISED_CORPUS_ACCOUNTING.csv,
+C32,Other methods,Records identified (potential-gap rows),168,searches/phase2/formal_corpus/phase2e4_overall_corpus_reconciliation/REVISED_SEARCH_AND_SCREENING_ACCOUNTING.md §2,"venue-first repositories 118; known-paper discovery 78; Google Scholar / citation searching 38 (multi-label, over 167 works)"
+C33,Other methods,Records removed before screening: same-work merge,1,searches/phase2/formal_corpus/phase2e4_overall_corpus_reconciliation/REVISED_SEARCH_AND_SCREENING_ACCOUNTING.md §2,Detective SAM workshop version merged into its ICLR 2026 archival work
+C34,Other methods,Works not screened: preprint or non-archival only,27,searches/phase2/formal_corpus/phase2e4_overall_corpus_reconciliation/REVISED_SEARCH_AND_SCREENING_ACCOUNTING.md §2,
+C35,Other methods,Works not screened: secondary or non-primary,3,searches/phase2/formal_corpus/phase2e4_overall_corpus_reconciliation/REVISED_SEARCH_AND_SCREENING_ACCOUNTING.md §2,
+C36,Other methods,"Works not screened: archival status unresolved (watchlist, not exclusions)",2,searches/phase2/formal_corpus/phase2e4_overall_corpus_reconciliation/REVISED_SEARCH_AND_SCREENING_ACCOUNTING.md §2,
+C37,Other methods,Records screened (title/abstract),135,searches/phase2/formal_corpus/phase2e4_overall_corpus_reconciliation/REVISED_SEARCH_AND_SCREENING_ACCOUNTING.md §2,
+C38,Other methods,Records excluded at title/abstract,13,searches/phase2/formal_corpus/phase2e4_overall_corpus_reconciliation/REVISED_SEARCH_AND_SCREENING_ACCOUNTING.md §2,
+C39,Other methods,Reports sought for retrieval,122,searches/phase2/formal_corpus/phase2e4_overall_corpus_reconciliation/REVISED_CORPUS_ACCOUNTING.csv,
+C40,Other methods,Reports not retrieved,8,searches/phase2/formal_corpus/phase2e4_overall_corpus_reconciliation/REVISED_CORPUS_ACCOUNTING.csv,all SpringerLink
+C41,Other methods,Reports assessed for eligibility (full text),114,searches/phase2/formal_corpus/phase2e4_overall_corpus_reconciliation/REVISED_CORPUS_ACCOUNTING.csv,
+C42,Other methods,Reports excluded at full text,46,searches/phase2/formal_corpus/phase2e4_overall_corpus_reconciliation/REVISED_CORPUS_ACCOUNTING.csv,
+C43,Other methods,Reports included,68,searches/phase2/formal_corpus/phase2e4_overall_corpus_reconciliation/REVISED_CORPUS_ACCOUNTING.csv,
+C44,Other methods,Studies included (new unique),68,searches/phase2/formal_corpus/phase2e4_overall_corpus_reconciliation/REVISED_CORPUS_ACCOUNTING.csv,
+C45,Both arms,Reports sought for retrieval,530,searches/phase2/formal_corpus/phase2e4_overall_corpus_reconciliation/REVISED_CORPUS_ACCOUNTING.csv,408 + 122
+C46,Both arms,Reports not retrieved,51,searches/phase2/formal_corpus/phase2e4_overall_corpus_reconciliation/REVISED_CORPUS_ACCOUNTING.csv,
+C47,Both arms,Reports assessed,479,searches/phase2/formal_corpus/phase2e4_overall_corpus_reconciliation/REVISED_CORPUS_ACCOUNTING.csv,
+C48,Both arms,Reports excluded at full text,156,searches/phase2/formal_corpus/phase2e4_overall_corpus_reconciliation/REVISED_CORPUS_ACCOUNTING.csv,
+C49,Both arms,Cross-arm same-work duplicates,0,searches/phase2/formal_corpus/phase2e4_overall_corpus_reconciliation/REVISED_CORPUS_ACCOUNTING.csv,
+C50,Both arms,Reports of included studies,323,searches/phase2/formal_corpus/phase2e4_overall_corpus_reconciliation/REVISED_CORPUS_ACCOUNTING.csv,
+C51,Both arms,Studies included in the review,322,searches/phase2/formal_corpus/phase2e4_overall_corpus_reconciliation/REVISED_CORPUS_ACCOUNTING.csv,

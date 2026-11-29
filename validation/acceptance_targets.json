@@ -1,0 +1,29 @@
+{
+ "_about": "Frozen values reported in the manuscript (version 3) and its Supplementary Material. These are acceptance targets for validation only; analysis/audit.py never reads this file. Units: studies (U1), property or claim records (U2), evidence links (U3), study-property cells (U4).",
+ "targets": [
+  {"id": "included_primary_studies", "value": 322, "unit": "studies", "definition": "Unique DFM_IDs in data/included_studies/PHASE4D2_INCLUDED_STUDIES.csv."},
+  {"id": "database_identification_arm_studies", "value": 254, "unit": "studies", "definition": "Studies with source_arm = DATABASE_SEARCH (Scopus plus supplemental IEEE Xplore, ACM DL, ScienceDirect, SpringerLink searches)."},
+  {"id": "other_methods_identification_arm_studies", "value": 68, "unit": "studies", "definition": "Studies with source_arm = OTHER_METHODS (PRISMA 2020 identification via other methods)."},
+  {"id": "included_reports", "value": 323, "unit": "reports", "definition": "Included studies plus documented second archival reports of the same study (DFM-0237); equals PRISMA count C50."},
+  {"id": "specific_trust_properties", "value": 10, "unit": "properties", "definition": "Specific trust properties F01-F10 (columns of the study-property state file)."},
+  {"id": "study_property_states", "value": 3220, "unit": "study-property cells", "definition": "322 studies x 10 specific trust properties, each cell holding one state of the property-state ladder."},
+  {"id": "final_property_records", "value": 707, "unit": "property records", "definition": "All final property records (study x property x evaluation procedure), specific F01-F10 and non-specific N1-N4."},
+  {"id": "evidence_links", "value": 713, "unit": "evidence links", "definition": "Rows of the frozen evidence-linkage table: one primary link per property record (707) plus 6 links recording merged source records."},
+  {"id": "specific_claim_records", "value": 347, "unit": "claim records", "definition": "Property records of F01-F10 whose claim strength is implicit, explicit or strong (claim present)."},
+  {"id": "measurements_without_a_claim", "value": 6, "unit": "property records", "definition": "F01-F10 property records with NO_CLAIM (measured, not claimed); measurement validity 'Not applicable'."},
+  {"id": "non_specific_property_records", "value": 354, "unit": "property records", "definition": "Property records of the non-specific trust-claim families N1-N4."},
+  {"id": "studies_claiming_specific_trust_properties", "value": 134, "unit": "studies", "definition": "Studies with at least one F01-F10 claim record."},
+  {"id": "studies_with_at_least_one_directly_aligned_evaluation", "value": 43, "unit": "studies", "definition": "Claiming studies with at least one directly aligned claim record (any specific property)."},
+  {"id": "studies_partial_proxy_at_best", "value": 42, "unit": "studies", "definition": "Claiming studies with at least one partial-proxy and no directly aligned claim record."},
+  {"id": "studies_no_in_construct_evaluation", "value": 49, "unit": "studies", "definition": "Claiming studies whose claim records are all construct-mismatched or without empirical evaluation."},
+  {"id": "claim_records_directly_aligned", "value": 66, "unit": "claim records", "definition": "Specific claim records classified ALIGNED."},
+  {"id": "claim_records_partial_proxy", "value": 111, "unit": "claim records", "definition": "Specific claim records classified PARTIAL_PROXY."},
+  {"id": "claim_records_construct_mismatched", "value": 59, "unit": "claim records", "definition": "Specific claim records classified MISMATCHED."},
+  {"id": "claim_records_no_empirical_evaluation", "value": 111, "unit": "claim records", "definition": "Specific claim records classified NOT_EVALUATED."},
+  {"id": "localization_grounding_directly_aligned_of_claim_records", "value": [56, 82], "unit": "claim records", "definition": "Evidence Grounding (subtype LOCALIZATION_EVIDENCE) claim records: directly aligned / all."},
+  {"id": "rationale_grounding_directly_aligned_of_claim_records", "value": [0, 76], "unit": "claim records", "definition": "Evidence Grounding (subtype RATIONALE_EVIDENCE) claim records: directly aligned / all."},
+  {"id": "explanation_decision_faithfulness_directly_aligned_of_claim_records", "value": [0, 51], "unit": "claim records", "definition": "Explanation-Decision Faithfulness (F02, both subtypes) claim records: directly aligned / all."},
+  {"id": "verdict_shift_tested_of_studies", "value": [272, 322], "unit": "studies", "definition": "Studies with YES on at least one of six verdict-level shift flags (generator, dataset, domain, corruption, adversarial, other) / all studies."},
+  {"id": "explanation_robustness_in_construct_of_explanation_producing_studies", "value": [20, 121], "unit": "studies", "definition": "Explanation-producing studies (explanation_component_present = YES_SYSTEM_OUTPUT) whose F10 state is in-construct (claimed and evaluated in-construct, or measured, not claimed) / explanation-producing studies. Note: Table 5 reports 18 F10 claiming studies with an in-construct claim record; the 20 additionally includes 2 studies in the state 'Measured, not claimed'."}
+ ]
+}

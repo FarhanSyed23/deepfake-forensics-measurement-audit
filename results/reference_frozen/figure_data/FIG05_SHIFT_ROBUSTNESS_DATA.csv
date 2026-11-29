@@ -1,0 +1,14 @@
+panel,item_code,item_label,n_studies,denominator_studies,pct,denominator_label,source,unit
+A,ANY_SHIFT_TESTED,Any of the six shift types,272,322,84.5,all reviewed studies,T18 ANY_SHIFT_TESTED,studies
+A,dataset_shift_tested,Dataset shift,209,322,64.9,all reviewed studies,T18 SHIFT_FLAG dataset_shift_tested,studies
+A,generator_shift_tested,Generator shift,205,322,63.7,all reviewed studies,T18 SHIFT_FLAG generator_shift_tested,studies
+A,corruption_shift_tested,Corruption / post-processing,130,322,40.4,all reviewed studies,T18 SHIFT_FLAG corruption_shift_tested,studies
+A,domain_shift_tested,Domain shift,42,322,13.0,all reviewed studies,T18 SHIFT_FLAG domain_shift_tested,studies
+A,other_shift_tested,Other shift,21,322,6.5,all reviewed studies,T18 SHIFT_FLAG other_shift_tested,studies
+A,adversarial_shift_tested,Adversarial shift,10,322,3.1,all reviewed studies,T18 SHIFT_FLAG adversarial_shift_tested,studies
+B,ALL_STUDIES,All reviewed studies,322,322,100.0,all reviewed studies,corpus size (Revision 1),studies
+B,ANY_SHIFT_TESTED,Test verdicts under at least one shift,272,322,84.5,all reviewed studies,T18 ANY_SHIFT_TESTED,studies
+B,EXPLANATION_SYSTEM_OUTPUT,Produce a system-output explanation,121,322,37.6,all reviewed studies,T20 explanation_component_present=YES_SYSTEM_OUTPUT,studies
+B,F10_IN_CONSTRUCT_AMONG_EXPLANATION,In-construct Explanation and Evidence Robustness Under Shift evaluation,20,121,16.5,explanation-producing studies,"T27 explanation cross-tab, F10 STATE_IN_CONSTRUCT_MEASURED (states: claimed and evaluated in-construct, or measured, not claimed)",studies
+B,F10_IN_CONSTRUCT_AMONG_SHIFT_TESTED,In-construct Explanation and Evidence Robustness Under Shift evaluation,20,272,,shift-testing studies (count only; many do not produce explanations),T19 F10_STATE_BY_SHIFT ANY_SHIFT_TESTED=YES: EV 18 + MNC 2 + IV 0,studies
+B_note,F10_CLAIMED_AMONG_EXPLANATION,Claim Explanation and Evidence Robustness Under Shift,24,121,19.8,explanation-producing studies,"T27 explanation cross-tab, F10 STATE_CLAIMED",studies

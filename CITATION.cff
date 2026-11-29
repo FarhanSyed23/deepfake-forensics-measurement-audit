@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite them using the metadata below. Once the associated manuscript is published, please cite the article as well."
+type: dataset
+title: "From Claim to Measurement: A Systematic Audit of Trust-Property Evaluation in Foundation-Model Deepfake Forensics. Data and reproducibility materials"
+version: 1.0.0
+abstract: "Analytical dataset, codebook and methodological records of a systematic review of 322 primary studies published in peer-reviewed venues (January 2023 to September 2026) on foundation-model deepfake forensics. Each claim about one of ten trust properties is paired with its evaluation procedure, and the resulting claim record is classified as directly aligned, partial proxy, construct-mismatched, or without empirical evaluation. The full release also contains analysis code that recomputes the reported results from these records. The records were produced by large language model agents under a codebook adopted by the authors and are marked as not human-verified. The associated manuscript has not yet been peer reviewed or published."
+authors:
+  - given-names: "Syed Mohammed"
+    family-names: "Farhan"
+    affiliation: "Mississippi State University"
+    email: "sm3955@msstate.edu"
+  - given-names: "Ravi"
+    family-names: "Prasad"
+  - given-names: "Souhail"
+    family-names: "Chakkour"
+  - given-names: "Sujan Kumar Reddy"
+    family-names: "Challa"
+  - given-names: "Sravan"
+    family-names: "Yella"
+  - given-names: "Charan"
+    family-names: "Gudla"
+contact:
+  - given-names: "Syed Mohammed"
+    family-names: "Farhan"
+    affiliation: "Mississippi State University"
+    email: "sm3955@msstate.edu"
+keywords:
+  - deepfake detection
+  - evaluation methodology
+  - explainable artificial intelligence
+  - foundation models
+  - measurement validity
+  - multimodal large language models
+  - systematic review
+  - trustworthy artificial intelligence

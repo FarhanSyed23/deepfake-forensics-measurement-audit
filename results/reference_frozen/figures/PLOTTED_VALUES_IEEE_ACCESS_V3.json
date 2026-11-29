@@ -1,0 +1,1212 @@
+{
+ "FIG01": {
+  "texts": [
+   "Primary study",
+   "A foundation-model\ndeepfake-forensic\nsystem or benchmark",
+   "Trust-property claim",
+   "A property attributed to\nthe system's output, e.g.\n'the explanation reflects\nthe evidence used'",
+   "Supporting evidence",
+   "What the study offers\nfor the claim: none,\nqualitative examples, or\na linked procedure",
+   "Evaluation procedure",
+   "e.g. localization vs\nreference masks; judge\nrating; text similarity;\ncomponent ablation",
+   "Actual measurement\ntarget",
+   "What the reported\nnumber actually tracks,\ne.g. region overlap;\nagreement with a text",
+   "compare claimed property with measured target",
+   "Measurement-validity classification",
+   "Does what is measured match what is claimed (on the claimed output,\nwith an appropriate reference standard, at the claim's scope)?",
+   "Directly aligned\nevaluation",
+   "The claimed property is\nmeasured on the claimed\noutput against an\nappropriate reference",
+   "Partial-proxy\nevaluation",
+   "A relevant but incomplete\nor indirect aspect of the\nclaimed property is\nmeasured",
+   "Construct-mismatched\nevaluation",
+   "The procedure offered\nmeasures a different\nconstruct or a different\noutput",
+   "No empirical\nevaluation",
+   "No linked procedure,\nor qualitative examples\nonly",
+   "no evidence, or qualitative examples only",
+   "In-construct evaluation = directly aligned or partial-proxy evaluation.",
+   "Example (localization-based grounding):",
+   "claim 'masks mark manipulated regions' → mask overlap with dataset\nmasks → directly aligned.",
+   "Example (explanation–decision faithfulness):",
+   "claim 'the rationale reflects the decision basis' → judge-rated\nquality score → construct-mismatched."
+  ]
+ },
+ "FIG02": {
+  "bars": [
+   {
+    "key": "F01|MO",
+    "width": 24.0,
+    "left": 0.0
+   },
+   {
+    "key": "F01|INC",
+    "width": 18.0,
+    "left": 24.0
+   },
+   {
+    "key": "F01|CNE",
+    "width": 33.0,
+    "left": 42.0
+   },
+   {
+    "key": "F01|EV",
+    "width": 60.0,
+    "left": 75.0
+   },
+   {
+    "key": "F02|MO",
+    "width": 11.0,
+    "left": 0.0
+   },
+   {
+    "key": "F02|INC",
+    "width": 1.0,
+    "left": 11.0
+   },
+   {
+    "key": "F02|CNE",
+    "width": 39.0,
+    "left": 12.0
+   },
+   {
+    "key": "F02|EV",
+    "width": 3.0,
+    "left": 51.0
+   },
+   {
+    "key": "F03|MO",
+    "width": 31.0,
+    "left": 0.0
+   },
+   {
+    "key": "F03|INC",
+    "width": 2.0,
+    "left": 31.0
+   },
+   {
+    "key": "F03|CNE",
+    "width": 18.0,
+    "left": 33.0
+   },
+   {
+    "key": "F03|EV",
+    "width": 3.0,
+    "left": 51.0
+   },
+   {
+    "key": "F04|MO",
+    "width": 25.0,
+    "left": 0.0
+   },
+   {
+    "key": "F04|INC",
+    "width": 5.0,
+    "left": 25.0
+   },
+   {
+    "key": "F04|CNE",
+    "width": 3.0,
+    "left": 30.0
+   },
+   {
+    "key": "F04|EV",
+    "width": 4.0,
+    "left": 33.0
+   },
+   {
+    "key": "F05|MO",
+    "width": 12.0,
+    "left": 0.0
+   },
+   {
+    "key": "F05|CNE",
+    "width": 8.0,
+    "left": 12.0
+   },
+   {
+    "key": "F05|MNC",
+    "width": 1.0,
+    "left": 20.0
+   },
+   {
+    "key": "F05|EV",
+    "width": 4.0,
+    "left": 21.0
+   },
+   {
+    "key": "F06|MO",
+    "width": 3.0,
+    "left": 0.0
+   },
+   {
+    "key": "F06|INC",
+    "width": 1.0,
+    "left": 3.0
+   },
+   {
+    "key": "F06|CNE",
+    "width": 3.0,
+    "left": 4.0
+   },
+   {
+    "key": "F06|EV",
+    "width": 2.0,
+    "left": 7.0
+   },
+   {
+    "key": "F07|MO",
+    "width": 8.0,
+    "left": 0.0
+   },
+   {
+    "key": "F07|INC",
+    "width": 1.0,
+    "left": 8.0
+   },
+   {
+    "key": "F07|CNE",
+    "width": 3.0,
+    "left": 9.0
+   },
+   {
+    "key": "F07|EV",
+    "width": 4.0,
+    "left": 12.0
+   },
+   {
+    "key": "F08|MO",
+    "width": 8.0,
+    "left": 0.0
+   },
+   {
+    "key": "F08|INC",
+    "width": 9.0,
+    "left": 8.0
+   },
+   {
+    "key": "F08|CNE",
+    "width": 3.0,
+    "left": 17.0
+   },
+   {
+    "key": "F08|EV",
+    "width": 9.0,
+    "left": 20.0
+   },
+   {
+    "key": "F09|MO",
+    "width": 50.0,
+    "left": 0.0
+   },
+   {
+    "key": "F09|CNE",
+    "width": 10.0,
+    "left": 50.0
+   },
+   {
+    "key": "F09|EV",
+    "width": 4.0,
+    "left": 60.0
+   },
+   {
+    "key": "F10|MO",
+    "width": 9.0,
+    "left": 0.0
+   },
+   {
+    "key": "F10|CNE",
+    "width": 10.0,
+    "left": 9.0
+   },
+   {
+    "key": "F10|MNC",
+    "width": 2.0,
+    "left": 19.0
+   },
+   {
+    "key": "F10|EV",
+    "width": 18.0,
+    "left": 21.0
+   }
+  ],
+  "columns": [
+   {
+    "property": "F01",
+    "NP": 187,
+    "IV": 0,
+    "row_total": 322
+   },
+   {
+    "property": "F02",
+    "NP": 268,
+    "IV": 0,
+    "row_total": 322
+   },
+   {
+    "property": "F03",
+    "NP": 268,
+    "IV": 0,
+    "row_total": 322
+   },
+   {
+    "property": "F04",
+    "NP": 285,
+    "IV": 0,
+    "row_total": 322
+   },
+   {
+    "property": "F05",
+    "NP": 297,
+    "IV": 0,
+    "row_total": 322
+   },
+   {
+    "property": "F06",
+    "NP": 313,
+    "IV": 0,
+    "row_total": 322
+   },
+   {
+    "property": "F07",
+    "NP": 306,
+    "IV": 0,
+    "row_total": 322
+   },
+   {
+    "property": "F08",
+    "NP": 293,
+    "IV": 0,
+    "row_total": 322
+   },
+   {
+    "property": "F09",
+    "NP": 258,
+    "IV": 0,
+    "row_total": 322
+   },
+   {
+    "property": "F10",
+    "NP": 283,
+    "IV": 0,
+    "row_total": 322
+   }
+  ],
+  "texts": [
+   "24",
+   "18",
+   "33",
+   "60",
+   "11",
+   "39",
+   "31",
+   "18",
+   "25",
+   "12",
+   "8",
+   "8",
+   "8",
+   "9",
+   "9",
+   "50",
+   "10",
+   "9",
+   "10",
+   "18",
+   "Number of studies (of 322) in each state other than 'Not present'",
+   "Evidence Grounding",
+   "Explanation–Decision\nFaithfulness",
+   "Unsupported Explanatory\nContent",
+   "Predictive Uncertainty",
+   "Probability Calibration",
+   "Abstention and Selective\nPrediction",
+   "External Verification",
+   "Retrieval- and Tool-Supported\nEvidence Use",
+   "Human Auditability and\nEscalation",
+   "Explanation and Evidence\nRobustness Under Shift",
+   "187",
+   "0",
+   "268",
+   "0",
+   "268",
+   "0",
+   "285",
+   "0",
+   "297",
+   "0",
+   "313",
+   "0",
+   "306",
+   "0",
+   "293",
+   "0",
+   "258",
+   "0",
+   "283",
+   "0",
+   "Not\npresent",
+   "Independently\nverified",
+   "Property state (bar segments, left to right)",
+   "Mentioned only",
+   "Implemented, not claimed",
+   "Claimed, without in-construct evaluation",
+   "Measured, not claimed",
+   "Claimed and evaluated in-construct"
+  ]
+ },
+ "FIG03": {
+  "bars": [
+   {
+    "key": "F01-LOC|claiming",
+    "width": 56.0,
+    "left": 0.0
+   },
+   {
+    "key": "F01-LOC|in_construct",
+    "width": 44.0,
+    "left": 0.0
+   },
+   {
+    "key": "F01-LOC|directly_aligned",
+    "width": 40.0,
+    "left": 0.0
+   },
+   {
+    "key": "F01-RAT|claiming",
+    "width": 51.0,
+    "left": 0.0
+   },
+   {
+    "key": "F01-RAT|in_construct",
+    "width": 23.0,
+    "left": 0.0
+   },
+   {
+    "key": "F01-RAT|directly_aligned",
+    "width": 0.0,
+    "left": 0.0
+   },
+   {
+    "key": "F02|claiming",
+    "width": 42.0,
+    "left": 0.0
+   },
+   {
+    "key": "F02|in_construct",
+    "width": 3.0,
+    "left": 0.0
+   },
+   {
+    "key": "F02|directly_aligned",
+    "width": 0.0,
+    "left": 0.0
+   },
+   {
+    "key": "F03|claiming",
+    "width": 21.0,
+    "left": 0.0
+   },
+   {
+    "key": "F03|in_construct",
+    "width": 3.0,
+    "left": 0.0
+   },
+   {
+    "key": "F03|directly_aligned",
+    "width": 0.0,
+    "left": 0.0
+   },
+   {
+    "key": "F04|claiming",
+    "width": 7.0,
+    "left": 0.0
+   },
+   {
+    "key": "F04|in_construct",
+    "width": 4.0,
+    "left": 0.0
+   },
+   {
+    "key": "F04|directly_aligned",
+    "width": 1.0,
+    "left": 0.0
+   },
+   {
+    "key": "F05|claiming",
+    "width": 12.0,
+    "left": 0.0
+   },
+   {
+    "key": "F05|in_construct",
+    "width": 4.0,
+    "left": 0.0
+   },
+   {
+    "key": "F05|directly_aligned",
+    "width": 2.0,
+    "left": 0.0
+   },
+   {
+    "key": "F06|claiming",
+    "width": 5.0,
+    "left": 0.0
+   },
+   {
+    "key": "F06|in_construct",
+    "width": 2.0,
+    "left": 0.0
+   },
+   {
+    "key": "F06|directly_aligned",
+    "width": 1.0,
+    "left": 0.0
+   },
+   {
+    "key": "F07|claiming",
+    "width": 7.0,
+    "left": 0.0
+   },
+   {
+    "key": "F07|in_construct",
+    "width": 4.0,
+    "left": 0.0
+   },
+   {
+    "key": "F07|directly_aligned",
+    "width": 0.0,
+    "left": 0.0
+   },
+   {
+    "key": "F08|claiming",
+    "width": 12.0,
+    "left": 0.0
+   },
+   {
+    "key": "F08|in_construct",
+    "width": 9.0,
+    "left": 0.0
+   },
+   {
+    "key": "F08|directly_aligned",
+    "width": 0.0,
+    "left": 0.0
+   },
+   {
+    "key": "F09|claiming",
+    "width": 14.0,
+    "left": 0.0
+   },
+   {
+    "key": "F09|in_construct",
+    "width": 4.0,
+    "left": 0.0
+   },
+   {
+    "key": "F09|directly_aligned",
+    "width": 1.0,
+    "left": 0.0
+   },
+   {
+    "key": "F10|claiming",
+    "width": 28.0,
+    "left": 0.0
+   },
+   {
+    "key": "F10|in_construct",
+    "width": 18.0,
+    "left": 0.0
+   },
+   {
+    "key": "F10|directly_aligned",
+    "width": 4.0,
+    "left": 0.0
+   }
+  ],
+  "texts": [
+   "Number of studies",
+   "Evidence Grounding\n(localization-based)",
+   "Evidence Grounding\n(rationale-based)",
+   "Explanation–Decision\nFaithfulness",
+   "Unsupported Explanatory\nContent",
+   "Predictive Uncertainty",
+   "Probability Calibration",
+   "Abstention and Selective\nPrediction",
+   "External Verification",
+   "Retrieval- and Tool-Supported\nEvidence Use",
+   "Human Auditability and\nEscalation",
+   "Explanation and Evidence\nRobustness Under Shift",
+   "56",
+   "44",
+   "40",
+   "51",
+   "23",
+   "0",
+   "42",
+   "3",
+   "0",
+   "21",
+   "3",
+   "0",
+   "7",
+   "4",
+   "1",
+   "12",
+   "4",
+   "2",
+   "5",
+   "2",
+   "1",
+   "7",
+   "4",
+   "0",
+   "12",
+   "9",
+   "0",
+   "14",
+   "4",
+   "1",
+   "28",
+   "18",
+   "4",
+   "Claiming",
+   "In-construct",
+   "Directly\naligned",
+   "Nested bars: each inner bar is a subset of the bar around it",
+   "Studies claiming the property",
+   "… of which: with in-construct evaluation",
+   "… of which: with directly aligned evaluation",
+   "Shaded row: property claimed by ≤ 14 studies (read as counts)"
+  ]
+ },
+ "FIG04": {
+  "bars": [
+   {
+    "key": "F01-LOC|directly_aligned",
+    "width": 68.29268292682927,
+    "left": 0.0
+   },
+   {
+    "key": "F01-LOC|partial_proxy",
+    "width": 13.414634146341463,
+    "left": 68.29268292682927
+   },
+   {
+    "key": "F01-LOC|construct_mismatched",
+    "width": 4.878048780487805,
+    "left": 81.70731707317074
+   },
+   {
+    "key": "F01-LOC|no_empirical_evaluation",
+    "width": 13.414634146341463,
+    "left": 86.58536585365854
+   },
+   {
+    "key": "F01-RAT|partial_proxy",
+    "width": 53.94736842105263,
+    "left": 0.0
+   },
+   {
+    "key": "F01-RAT|construct_mismatched",
+    "width": 21.05263157894737,
+    "left": 53.94736842105263
+   },
+   {
+    "key": "F01-RAT|no_empirical_evaluation",
+    "width": 25.0,
+    "left": 75.0
+   },
+   {
+    "key": "F02|partial_proxy",
+    "width": 5.882352941176471,
+    "left": 0.0
+   },
+   {
+    "key": "F02|construct_mismatched",
+    "width": 27.45098039215686,
+    "left": 5.882352941176471
+   },
+   {
+    "key": "F02|no_empirical_evaluation",
+    "width": 66.66666666666667,
+    "left": 33.33333333333333
+   },
+   {
+    "key": "F03|partial_proxy",
+    "width": 17.857142857142858,
+    "left": 0.0
+   },
+   {
+    "key": "F03|construct_mismatched",
+    "width": 32.142857142857146,
+    "left": 17.857142857142858
+   },
+   {
+    "key": "F03|no_empirical_evaluation",
+    "width": 50.0,
+    "left": 50.0
+   },
+   {
+    "key": "F04|directly_aligned",
+    "width": 16.666666666666668,
+    "left": 0.0
+   },
+   {
+    "key": "F04|partial_proxy",
+    "width": 50.0,
+    "left": 16.666666666666668
+   },
+   {
+    "key": "F04|construct_mismatched",
+    "width": 16.666666666666668,
+    "left": 66.66666666666667
+   },
+   {
+    "key": "F04|no_empirical_evaluation",
+    "width": 16.666666666666668,
+    "left": 83.33333333333334
+   },
+   {
+    "key": "F05|directly_aligned",
+    "width": 13.333333333333334,
+    "left": 0.0
+   },
+   {
+    "key": "F05|partial_proxy",
+    "width": 20.0,
+    "left": 13.333333333333334
+   },
+   {
+    "key": "F05|construct_mismatched",
+    "width": 40.0,
+    "left": 33.333333333333336
+   },
+   {
+    "key": "F05|no_empirical_evaluation",
+    "width": 26.666666666666668,
+    "left": 73.33333333333334
+   },
+   {
+    "key": "F06|directly_aligned",
+    "width": 20.0,
+    "left": 0.0
+   },
+   {
+    "key": "F06|partial_proxy",
+    "width": 20.0,
+    "left": 20.0
+   },
+   {
+    "key": "F06|construct_mismatched",
+    "width": 40.0,
+    "left": 40.0
+   },
+   {
+    "key": "F06|no_empirical_evaluation",
+    "width": 20.0,
+    "left": 80.0
+   },
+   {
+    "key": "F07|partial_proxy",
+    "width": 44.44444444444444,
+    "left": 0.0
+   },
+   {
+    "key": "F07|construct_mismatched",
+    "width": 22.22222222222222,
+    "left": 44.44444444444444
+   },
+   {
+    "key": "F07|no_empirical_evaluation",
+    "width": 33.333333333333336,
+    "left": 66.66666666666666
+   },
+   {
+    "key": "F08|partial_proxy",
+    "width": 75.0,
+    "left": 0.0
+   },
+   {
+    "key": "F08|construct_mismatched",
+    "width": 6.25,
+    "left": 75.0
+   },
+   {
+    "key": "F08|no_empirical_evaluation",
+    "width": 18.75,
+    "left": 81.25
+   },
+   {
+    "key": "F09|directly_aligned",
+    "width": 6.25,
+    "left": 0.0
+   },
+   {
+    "key": "F09|partial_proxy",
+    "width": 25.0,
+    "left": 6.25
+   },
+   {
+    "key": "F09|construct_mismatched",
+    "width": 12.5,
+    "left": 31.25
+   },
+   {
+    "key": "F09|no_empirical_evaluation",
+    "width": 56.25,
+    "left": 43.75
+   },
+   {
+    "key": "F10|directly_aligned",
+    "width": 11.11111111111111,
+    "left": 0.0
+   },
+   {
+    "key": "F10|partial_proxy",
+    "width": 58.333333333333336,
+    "left": 11.11111111111111
+   },
+   {
+    "key": "F10|construct_mismatched",
+    "width": 2.7777777777777777,
+    "left": 69.44444444444444
+   },
+   {
+    "key": "F10|no_empirical_evaluation",
+    "width": 27.77777777777778,
+    "left": 72.22222222222221
+   }
+  ],
+  "counts": [
+   {
+    "row": "F01-LOC",
+    "category": "directly_aligned",
+    "count": 56,
+    "n": 82
+   },
+   {
+    "row": "F01-LOC",
+    "category": "partial_proxy",
+    "count": 11,
+    "n": 82
+   },
+   {
+    "row": "F01-LOC",
+    "category": "construct_mismatched",
+    "count": 4,
+    "n": 82
+   },
+   {
+    "row": "F01-LOC",
+    "category": "no_empirical_evaluation",
+    "count": 11,
+    "n": 82
+   },
+   {
+    "row": "F01-RAT",
+    "category": "directly_aligned",
+    "count": 0,
+    "n": 76
+   },
+   {
+    "row": "F01-RAT",
+    "category": "partial_proxy",
+    "count": 41,
+    "n": 76
+   },
+   {
+    "row": "F01-RAT",
+    "category": "construct_mismatched",
+    "count": 16,
+    "n": 76
+   },
+   {
+    "row": "F01-RAT",
+    "category": "no_empirical_evaluation",
+    "count": 19,
+    "n": 76
+   },
+   {
+    "row": "F02",
+    "category": "directly_aligned",
+    "count": 0,
+    "n": 51
+   },
+   {
+    "row": "F02",
+    "category": "partial_proxy",
+    "count": 3,
+    "n": 51
+   },
+   {
+    "row": "F02",
+    "category": "construct_mismatched",
+    "count": 14,
+    "n": 51
+   },
+   {
+    "row": "F02",
+    "category": "no_empirical_evaluation",
+    "count": 34,
+    "n": 51
+   },
+   {
+    "row": "F03",
+    "category": "directly_aligned",
+    "count": 0,
+    "n": 28
+   },
+   {
+    "row": "F03",
+    "category": "partial_proxy",
+    "count": 5,
+    "n": 28
+   },
+   {
+    "row": "F03",
+    "category": "construct_mismatched",
+    "count": 9,
+    "n": 28
+   },
+   {
+    "row": "F03",
+    "category": "no_empirical_evaluation",
+    "count": 14,
+    "n": 28
+   },
+   {
+    "row": "F04",
+    "category": "directly_aligned",
+    "count": 2,
+    "n": 12
+   },
+   {
+    "row": "F04",
+    "category": "partial_proxy",
+    "count": 6,
+    "n": 12
+   },
+   {
+    "row": "F04",
+    "category": "construct_mismatched",
+    "count": 2,
+    "n": 12
+   },
+   {
+    "row": "F04",
+    "category": "no_empirical_evaluation",
+    "count": 2,
+    "n": 12
+   },
+   {
+    "row": "F05",
+    "category": "directly_aligned",
+    "count": 2,
+    "n": 15
+   },
+   {
+    "row": "F05",
+    "category": "partial_proxy",
+    "count": 3,
+    "n": 15
+   },
+   {
+    "row": "F05",
+    "category": "construct_mismatched",
+    "count": 6,
+    "n": 15
+   },
+   {
+    "row": "F05",
+    "category": "no_empirical_evaluation",
+    "count": 4,
+    "n": 15
+   },
+   {
+    "row": "F06",
+    "category": "directly_aligned",
+    "count": 1,
+    "n": 5
+   },
+   {
+    "row": "F06",
+    "category": "partial_proxy",
+    "count": 1,
+    "n": 5
+   },
+   {
+    "row": "F06",
+    "category": "construct_mismatched",
+    "count": 2,
+    "n": 5
+   },
+   {
+    "row": "F06",
+    "category": "no_empirical_evaluation",
+    "count": 1,
+    "n": 5
+   },
+   {
+    "row": "F07",
+    "category": "directly_aligned",
+    "count": 0,
+    "n": 9
+   },
+   {
+    "row": "F07",
+    "category": "partial_proxy",
+    "count": 4,
+    "n": 9
+   },
+   {
+    "row": "F07",
+    "category": "construct_mismatched",
+    "count": 2,
+    "n": 9
+   },
+   {
+    "row": "F07",
+    "category": "no_empirical_evaluation",
+    "count": 3,
+    "n": 9
+   },
+   {
+    "row": "F08",
+    "category": "directly_aligned",
+    "count": 0,
+    "n": 16
+   },
+   {
+    "row": "F08",
+    "category": "partial_proxy",
+    "count": 12,
+    "n": 16
+   },
+   {
+    "row": "F08",
+    "category": "construct_mismatched",
+    "count": 1,
+    "n": 16
+   },
+   {
+    "row": "F08",
+    "category": "no_empirical_evaluation",
+    "count": 3,
+    "n": 16
+   },
+   {
+    "row": "F09",
+    "category": "directly_aligned",
+    "count": 1,
+    "n": 16
+   },
+   {
+    "row": "F09",
+    "category": "partial_proxy",
+    "count": 4,
+    "n": 16
+   },
+   {
+    "row": "F09",
+    "category": "construct_mismatched",
+    "count": 2,
+    "n": 16
+   },
+   {
+    "row": "F09",
+    "category": "no_empirical_evaluation",
+    "count": 9,
+    "n": 16
+   },
+   {
+    "row": "F10",
+    "category": "directly_aligned",
+    "count": 4,
+    "n": 36
+   },
+   {
+    "row": "F10",
+    "category": "partial_proxy",
+    "count": 21,
+    "n": 36
+   },
+   {
+    "row": "F10",
+    "category": "construct_mismatched",
+    "count": 1,
+    "n": 36
+   },
+   {
+    "row": "F10",
+    "category": "no_empirical_evaluation",
+    "count": 10,
+    "n": 36
+   }
+  ],
+  "texts": [
+   "56",
+   "11",
+   "11",
+   "n = 82",
+   "41",
+   "16",
+   "19",
+   "n = 76",
+   "14",
+   "34",
+   "n = 51",
+   "5",
+   "9",
+   "14",
+   "n = 28",
+   "2",
+   "6",
+   "2",
+   "2",
+   "n = 12",
+   "2",
+   "3",
+   "6",
+   "4",
+   "n = 15",
+   "1",
+   "1",
+   "2",
+   "1",
+   "n = 5",
+   "4",
+   "2",
+   "3",
+   "n = 9",
+   "12",
+   "1",
+   "3",
+   "n = 16",
+   "1",
+   "4",
+   "2",
+   "9",
+   "n = 16",
+   "4",
+   "21",
+   "10",
+   "n = 36",
+   "Share of the property's claim records (%); segment labels are claim-record counts",
+   "Evidence Grounding\n(localization-based)",
+   "Evidence Grounding\n(rationale-based)",
+   "Explanation–Decision\nFaithfulness",
+   "Unsupported Explanatory\nContent",
+   "Predictive Uncertainty",
+   "Probability Calibration",
+   "Abstention and Selective\nPrediction",
+   "External Verification",
+   "Retrieval- and Tool-Supported\nEvidence Use",
+   "Human Auditability and\nEscalation",
+   "Explanation and Evidence\nRobustness Under Shift",
+   "Directly aligned",
+   "Partial proxy",
+   "Construct-mismatched",
+   "No empirical evaluation"
+  ]
+ },
+ "FIG05": {
+  "bars": [
+   {
+    "key": "A|ANY_SHIFT_TESTED",
+    "width": 272.0,
+    "left": 0.0
+   },
+   {
+    "key": "A|dataset_shift_tested",
+    "width": 209.0,
+    "left": 0.0
+   },
+   {
+    "key": "A|generator_shift_tested",
+    "width": 205.0,
+    "left": 0.0
+   },
+   {
+    "key": "A|corruption_shift_tested",
+    "width": 130.0,
+    "left": 0.0
+   },
+   {
+    "key": "A|domain_shift_tested",
+    "width": 42.0,
+    "left": 0.0
+   },
+   {
+    "key": "A|other_shift_tested",
+    "width": 21.0,
+    "left": 0.0
+   },
+   {
+    "key": "A|adversarial_shift_tested",
+    "width": 10.0,
+    "left": 0.0
+   },
+   {
+    "key": "B|denominator|322",
+    "width": 322.0,
+    "left": 0.0
+   },
+   {
+    "key": "B|numerator|272",
+    "width": 272.0,
+    "left": 0.0
+   },
+   {
+    "key": "B|denominator|121",
+    "width": 121.0,
+    "left": 0.0
+   },
+   {
+    "key": "B|numerator|20",
+    "width": 20.0,
+    "left": 0.0
+   }
+  ],
+  "texts": [
+   "272 (84.5%)",
+   "209 (64.9%)",
+   "205 (63.7%)",
+   "130 (40.4%)",
+   "42 (13.0%)",
+   "21 (6.5%)",
+   "10 (3.1%)",
+   "Studies",
+   "Any of the six shift types",
+   "Dataset shift",
+   "Generator shift",
+   "Corruption / post-processing",
+   "Domain shift",
+   "Other shift",
+   "Adversarial shift",
+   "272 of 322 studies (84.5%)",
+   "20 of 121 explanation-producing studies (16.5%)",
+   "Studies",
+   "Verdict tested under shift\n(all reviewed studies)",
+   "Explanation or evidence output\nevaluated under shift, in-construct\n(explanation-producing studies)",
+   "A",
+   "Verdict robustness: studies testing the verdict under each type of distribution shift (of 322)",
+   "B",
+   "Verdict versus explanation robustness: different populations, each shown with its own denominator",
+   "Light bar = population; dark bar = studies meeting the criterion. All 20 explanation-robustness studies are also among the 272."
+  ],
+  "panelB_values": {
+   "verdict": [
+    272,
+    322
+   ],
+   "explanation": [
+    20,
+    121
+   ],
+   "f10_among_shift_tested": 20
+  }
+ },
+ "_meta": {
+  "palette": "C_PLUS",
+  "matplotlib": "3.7.5",
+  "python": "3.8.2",
+  "source_data": "frozen Phase 4B figure data (results/reference_frozen/figure_data/ in this repository)"
+ }
+}

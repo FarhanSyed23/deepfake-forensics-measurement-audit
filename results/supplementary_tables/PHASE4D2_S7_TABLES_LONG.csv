@@ -1,0 +1,459 @@
+table,field,value,internal_token,n_studies,denominator,pct,source
+S7.1 Study type,Study type (primary),System or method,SYSTEM_OR_METHOD,264,322,82.0,Phase 3C T20
+S7.1 Study type,Study type (primary),Benchmark or dataset,BENCHMARK_OR_DATASET,32,322,9.9,Phase 3C T20
+S7.1 Study type,Study type (primary),Empirical audit,EMPIRICAL_AUDIT,21,322,6.5,Phase 3C T20
+S7.1 Study type,Study type (primary),Evaluation method,EVALUATION_METHOD,5,322,1.6,Phase 3C T20
+S7.1 Study type,Study type (secondary; multi-valued),None,NONE,224,322,69.6,Phase 3C T20
+S7.1 Study type,Study type (secondary; multi-valued),System or method,SYSTEM_OR_METHOD,14,322,4.3,Phase 3C T20
+S7.1 Study type,Study type (secondary; multi-valued),Benchmark or dataset,BENCHMARK_OR_DATASET,71,322,22.0,Phase 3C T20
+S7.1 Study type,Study type (secondary; multi-valued),Empirical audit,EMPIRICAL_AUDIT,10,322,3.1,Phase 3C T20
+S7.1 Study type,Study type (secondary; multi-valued),Evaluation method,EVALUATION_METHOD,4,322,1.2,Phase 3C T20
+S7.1 Study type,Study type (secondary; multi-valued),Deployed system or case study,DEPLOYED_SYSTEM_OR_CASE_STUDY,1,322,0.3,Phase 3C T20
+"S7.2 Foundation models: family, mechanism, role and adaptation",Foundation-model family (multi-valued),CLIP family,CLIP_FAMILY,194,322,60.2,Phase 3C T20
+"S7.2 Foundation models: family, mechanism, role and adaptation",Foundation-model family (multi-valued),Other contrastive vision–language encoder,OTHER_CONTRASTIVE_VLM_ENCODER,16,322,5.0,Phase 3C T20
+"S7.2 Foundation models: family, mechanism, role and adaptation",Foundation-model family (multi-valued),DINO / MAE / SAM family,DINO_MAE_SAM_FAMILY,53,322,16.5,Phase 3C T20
+"S7.2 Foundation models: family, mechanism, role and adaptation",Foundation-model family (multi-valued),Other vision foundation model,OTHER_VISION_FM,7,322,2.2,Phase 3C T20
+"S7.2 Foundation models: family, mechanism, role and adaptation",Foundation-model family (multi-valued),"Multimodal LLM, open weights",MLLM_OPEN_WEIGHT,101,322,31.4,Phase 3C T20
+"S7.2 Foundation models: family, mechanism, role and adaptation",Foundation-model family (multi-valued),"Multimodal LLM, proprietary",MLLM_PROPRIETARY,46,322,14.3,Phase 3C T20
+"S7.2 Foundation models: family, mechanism, role and adaptation",Foundation-model family (multi-valued),Text-only LLM,LLM_TEXT_ONLY,9,322,2.8,Phase 3C T20
+"S7.2 Foundation models: family, mechanism, role and adaptation",Foundation-model family (multi-valued),Audio or audio-visual encoder,AUDIO_OR_AUDIOVISUAL_FM,13,322,4.0,Phase 3C T20
+"S7.2 Foundation models: family, mechanism, role and adaptation",Foundation-model family (multi-valued),Generative model repurposed in the detector,GENERATIVE_FM_REPURPOSED,11,322,3.4,Phase 3C T20
+"S7.2 Foundation models: family, mechanism, role and adaptation",Foundation-model family (multi-valued),Author-pretrained domain foundation model,AUTHOR_PRETRAINED_DOMAIN_FM,2,322,0.6,Phase 3C T20
+"S7.2 Foundation models: family, mechanism, role and adaptation",Foundation-model family (multi-valued),Other,OTHER_SPECIFY,5,322,1.6,Phase 3C T20
+"S7.2 Foundation models: family, mechanism, role and adaptation",Foundation model required at inference,Yes,YES,312,322,96.9,Phase 3C T20
+"S7.2 Foundation models: family, mechanism, role and adaptation",Foundation model required at inference,Partly,PARTIAL,8,322,2.5,Phase 3C T20
+"S7.2 Foundation models: family, mechanism, role and adaptation",Foundation model required at inference,Unclear,UNCLEAR,2,322,0.6,Phase 3C T20
+"S7.2 Foundation models: family, mechanism, role and adaptation",Mechanism (multi-valued),FM encoder,P1,231,322,71.7,Phase 3C T21
+"S7.2 Foundation models: family, mechanism, role and adaptation",Mechanism (multi-valued),Vision–language decision,P2,69,322,21.4,Phase 3C T21
+"S7.2 Foundation models: family, mechanism, role and adaptation",Mechanism (multi-valued),Multimodal LLM,P3,117,322,36.3,Phase 3C T21
+"S7.2 Foundation models: family, mechanism, role and adaptation",Mechanism (multi-valued),Trained reasoning,P4,22,322,6.8,Phase 3C T21
+"S7.2 Foundation models: family, mechanism, role and adaptation",Mechanism (multi-valued),Retrieval / RAG,P5,16,322,5.0,Phase 3C T21
+"S7.2 Foundation models: family, mechanism, role and adaptation",Mechanism (multi-valued),Tools,P6,7,322,2.2,Phase 3C T21
+"S7.2 Foundation models: family, mechanism, role and adaptation",Mechanism (multi-valued),Agents,P7,8,322,2.5,Phase 3C T21
+"S7.2 Foundation models: family, mechanism, role and adaptation",Mechanism (multi-valued),Text-only LLM,P8_TEXT_LLM,7,322,2.2,Phase 3C T21
+"S7.2 Foundation models: family, mechanism, role and adaptation",Foundation-model role (multi-valued),Central,CENTRAL,227,322,70.5,Phase 3C T22
+"S7.2 Foundation models: family, mechanism, role and adaptation",Foundation-model role (multi-valued),Component,COMPONENT,96,322,29.8,Phase 3C T22
+"S7.2 Foundation models: family, mechanism, role and adaptation",Foundation-model role (multi-valued),Evaluated subject,EVALUATED_SUBJECT,66,322,20.5,Phase 3C T22
+"S7.2 Foundation models: family, mechanism, role and adaptation",Foundation-model adaptation (multi-valued),"Frozen, zero-shot or prompted",FROZEN_ZERO_SHOT_OR_PROMPTED,74,322,23.0,Phase 3C T22
+"S7.2 Foundation models: family, mechanism, role and adaptation",Foundation-model adaptation (multi-valued),Frozen with trained head or modules,FROZEN_WITH_TRAINED_HEAD_OR_MODULES,128,322,39.8,Phase 3C T22
+"S7.2 Foundation models: family, mechanism, role and adaptation",Foundation-model adaptation (multi-valued),Parameter-efficient tuning,PARAMETER_EFFICIENT_TUNING,133,322,41.3,Phase 3C T22
+"S7.2 Foundation models: family, mechanism, role and adaptation",Foundation-model adaptation (multi-valued),Full fine-tuning,FULL_FINE_TUNING,45,322,14.0,Phase 3C T22
+"S7.2 Foundation models: family, mechanism, role and adaptation",Foundation-model adaptation (multi-valued),Instruction tuning (SFT),INSTRUCTION_TUNING_SFT,57,322,17.7,Phase 3C T22
+"S7.2 Foundation models: family, mechanism, role and adaptation",Foundation-model adaptation (multi-valued),RL or preference tuning,RL_OR_PREFERENCE_TUNING,18,322,5.6,Phase 3C T22
+"S7.2 Foundation models: family, mechanism, role and adaptation",Foundation-model adaptation (multi-valued),Author-pretrained,AUTHOR_PRETRAINED,3,322,0.9,Phase 3C T22
+"S7.2 Foundation models: family, mechanism, role and adaptation",Foundation-model adaptation (multi-valued),Mixed across evaluated subjects,MIXED_ACROSS_EVALUATED_SUBJECTS,3,322,0.9,Phase 3C T22
+"S7.2 Foundation models: family, mechanism, role and adaptation",Foundation-model adaptation (multi-valued),Not reported,NOT_REPORTED,1,322,0.3,Phase 3C T22
+"S7.2 Foundation models: family, mechanism, role and adaptation",Foundation-model adaptation (multi-valued),Unclear,UNCLEAR,20,322,6.2,Phase 3C T22
+S7.3 Modality and forensic task,Modality (multi-valued),General image,IMAGE_GENERAL,173,322,53.7,Phase 3C T23
+S7.3 Modality and forensic task,Modality (multi-valued),Face image,IMAGE_FACE,124,322,38.5,Phase 3C T23
+S7.3 Modality and forensic task,Modality (multi-valued),Face video,VIDEO_FACE,69,322,21.4,Phase 3C T23
+S7.3 Modality and forensic task,Modality (multi-valued),General video,VIDEO_GENERAL,28,322,8.7,Phase 3C T23
+S7.3 Modality and forensic task,Modality (multi-valued),Audiovisual,AUDIOVISUAL,22,322,6.8,Phase 3C T23
+S7.3 Modality and forensic task,Modality (multi-valued),Image–text,MULTIMODAL_IMAGE_TEXT,14,322,4.3,Phase 3C T23
+S7.3 Modality and forensic task,Modality (multi-valued),Other,OTHER_SPECIFY,1,322,0.3,Phase 3C T23
+S7.3 Modality and forensic task,Forensic task (multi-valued),Binary real/fake detection,BINARY_DETECTION,308,322,95.7,Phase 3C T23
+S7.3 Modality and forensic task,Forensic task (multi-valued),Manipulation-type classification,MANIPULATION_TYPE_CLASSIFICATION,22,322,6.8,Phase 3C T23
+S7.3 Modality and forensic task,Forensic task (multi-valued),Spatial localisation,SPATIAL_LOCALIZATION,48,322,14.9,Phase 3C T23
+S7.3 Modality and forensic task,Forensic task (multi-valued),Temporal localisation,TEMPORAL_LOCALIZATION,11,322,3.4,Phase 3C T23
+S7.3 Modality and forensic task,Forensic task (multi-valued),Source attribution,SOURCE_ATTRIBUTION,13,322,4.0,Phase 3C T23
+S7.3 Modality and forensic task,Forensic task (multi-valued),Explanation or rationale generation,EXPLANATION_OR_RATIONALE_GENERATION,88,322,27.3,Phase 3C T23
+S7.3 Modality and forensic task,Forensic task (multi-valued),Forensic question answering or reasoning,FORENSIC_QA_OR_REASONING,15,322,4.7,Phase 3C T23
+S7.3 Modality and forensic task,Forensic task (multi-valued),Forensic report generation,FORENSIC_REPORT_GENERATION,4,322,1.2,Phase 3C T23
+S7.3 Modality and forensic task,Forensic task (multi-valued),Claim or context verification,CLAIM_OR_CONTEXT_VERIFICATION,6,322,1.9,Phase 3C T23
+S7.3 Modality and forensic task,Forensic task (multi-valued),Other,OTHER_SPECIFY,18,322,5.6,Phase 3C T23
+"S7.4 System components: explanation, reasoning, retrieval, tools, agents, uncertainty, verification, human involvement",Reasoning component present,Yes,YES,96,322,29.8,Phase 3C T20
+"S7.4 System components: explanation, reasoning, retrieval, tools, agents, uncertainty, verification, human involvement",Reasoning component present,No,NO,226,322,70.2,Phase 3C T20
+"S7.4 System components: explanation, reasoning, retrieval, tools, agents, uncertainty, verification, human involvement",Reasoning type (multi-valued),None,NONE,226,322,70.2,Phase 3C T20
+"S7.4 System components: explanation, reasoning, retrieval, tools, agents, uncertainty, verification, human involvement",Reasoning type (multi-valued),Free-text explanation after the verdict,FREE_TEXT_EXPLANATION_AFTER_VERDICT,65,322,20.2,Phase 3C T20
+"S7.4 System components: explanation, reasoning, retrieval, tools, agents, uncertainty, verification, human involvement",Reasoning type (multi-valued),Chain of thought before the verdict,CHAIN_OF_THOUGHT_BEFORE_VERDICT,25,322,7.8,Phase 3C T20
+"S7.4 System components: explanation, reasoning, retrieval, tools, agents, uncertainty, verification, human involvement",Reasoning type (multi-valued),Reasoning optimised by reinforcement learning,RL_OPTIMIZED_REASONING,18,322,5.6,Phase 3C T20
+"S7.4 System components: explanation, reasoning, retrieval, tools, agents, uncertainty, verification, human involvement",Reasoning type (multi-valued),Multi-step agentic reasoning,MULTI_STEP_AGENTIC_REASONING,8,322,2.5,Phase 3C T20
+"S7.4 System components: explanation, reasoning, retrieval, tools, agents, uncertainty, verification, human involvement",Reasoning type (multi-valued),Structured or template reasoning,STRUCTURED_OR_TEMPLATE_REASONING,38,322,11.8,Phase 3C T20
+"S7.4 System components: explanation, reasoning, retrieval, tools, agents, uncertainty, verification, human involvement",Reasoning type (multi-valued),Other,OTHER_SPECIFY,6,322,1.9,Phase 3C T20
+"S7.4 System components: explanation, reasoning, retrieval, tools, agents, uncertainty, verification, human involvement",Explanation component present,"Yes, as system output",YES_SYSTEM_OUTPUT,121,322,37.6,Phase 3C T20
+"S7.4 System components: explanation, reasoning, retrieval, tools, agents, uncertainty, verification, human involvement",Explanation component present,Author-side analysis visualisation only,ANALYSIS_VISUALIZATION_ONLY,121,322,37.6,Phase 3C T20
+"S7.4 System components: explanation, reasoning, retrieval, tools, agents, uncertainty, verification, human involvement",Explanation component present,No,NO,74,322,23.0,Phase 3C T20
+"S7.4 System components: explanation, reasoning, retrieval, tools, agents, uncertainty, verification, human involvement",Explanation component present,Unclear,UNCLEAR,6,322,1.9,Phase 3C T20
+"S7.4 System components: explanation, reasoning, retrieval, tools, agents, uncertainty, verification, human involvement",Explanation type (multi-valued),None,NONE,74,322,23.0,Phase 3C T20
+"S7.4 System components: explanation, reasoning, retrieval, tools, agents, uncertainty, verification, human involvement",Explanation type (multi-valued),Natural-language rationale,NATURAL_LANGUAGE_RATIONALE,93,322,28.9,Phase 3C T20
+"S7.4 System components: explanation, reasoning, retrieval, tools, agents, uncertainty, verification, human involvement",Explanation type (multi-valued),Localisation mask or box,LOCALIZATION_MASK_OR_BOX,50,322,15.5,Phase 3C T20
+"S7.4 System components: explanation, reasoning, retrieval, tools, agents, uncertainty, verification, human involvement",Explanation type (multi-valued),Saliency or attribution map,SALIENCY_OR_ATTRIBUTION_MAP,77,322,23.9,Phase 3C T20
+"S7.4 System components: explanation, reasoning, retrieval, tools, agents, uncertainty, verification, human involvement",Explanation type (multi-valued),Concept or attribute scores,CONCEPT_OR_ATTRIBUTE_SCORES,9,322,2.8,Phase 3C T20
+"S7.4 System components: explanation, reasoning, retrieval, tools, agents, uncertainty, verification, human involvement",Explanation type (multi-valued),Structured report,STRUCTURED_REPORT,8,322,2.5,Phase 3C T20
+"S7.4 System components: explanation, reasoning, retrieval, tools, agents, uncertainty, verification, human involvement",Explanation type (multi-valued),Retrieved examples or evidence,RETRIEVED_EXAMPLES_OR_EVIDENCE,3,322,0.9,Phase 3C T20
+"S7.4 System components: explanation, reasoning, retrieval, tools, agents, uncertainty, verification, human involvement",Explanation type (multi-valued),Embedding or feature visualisation,EMBEDDING_OR_FEATURE_VISUALIZATION,84,322,26.1,Phase 3C T20
+"S7.4 System components: explanation, reasoning, retrieval, tools, agents, uncertainty, verification, human involvement",Explanation type (multi-valued),Evidence or reasoning graph,EVIDENCE_OR_REASONING_GRAPH,2,322,0.6,Phase 3C T20
+"S7.4 System components: explanation, reasoning, retrieval, tools, agents, uncertainty, verification, human involvement",Explanation type (multi-valued),Other,OTHER_SPECIFY,30,322,9.3,Phase 3C T20
+"S7.4 System components: explanation, reasoning, retrieval, tools, agents, uncertainty, verification, human involvement",Retrieval present,Yes,YES,17,322,5.3,Phase 3C T20
+"S7.4 System components: explanation, reasoning, retrieval, tools, agents, uncertainty, verification, human involvement",Retrieval present,No,NO,304,322,94.4,Phase 3C T20
+"S7.4 System components: explanation, reasoning, retrieval, tools, agents, uncertainty, verification, human involvement",Retrieval present,Unclear,UNCLEAR,1,322,0.3,Phase 3C T20
+"S7.4 System components: explanation, reasoning, retrieval, tools, agents, uncertainty, verification, human involvement",Retrieval-augmented generation present,Yes,YES,10,322,3.1,Phase 3C T20
+"S7.4 System components: explanation, reasoning, retrieval, tools, agents, uncertainty, verification, human involvement",Retrieval-augmented generation present,No,NO,311,322,96.6,Phase 3C T20
+"S7.4 System components: explanation, reasoning, retrieval, tools, agents, uncertainty, verification, human involvement",Retrieval-augmented generation present,Unclear,UNCLEAR,1,322,0.3,Phase 3C T20
+"S7.4 System components: explanation, reasoning, retrieval, tools, agents, uncertainty, verification, human involvement",Tool use present,Yes,YES,7,322,2.2,Phase 3C T20
+"S7.4 System components: explanation, reasoning, retrieval, tools, agents, uncertainty, verification, human involvement",Tool use present,No,NO,313,322,97.2,Phase 3C T20
+"S7.4 System components: explanation, reasoning, retrieval, tools, agents, uncertainty, verification, human involvement",Tool use present,Unclear,UNCLEAR,2,322,0.6,Phase 3C T20
+"S7.4 System components: explanation, reasoning, retrieval, tools, agents, uncertainty, verification, human involvement",Agent present,Yes,YES,8,322,2.5,Phase 3C T20
+"S7.4 System components: explanation, reasoning, retrieval, tools, agents, uncertainty, verification, human involvement",Agent present,No,NO,314,322,97.5,Phase 3C T20
+"S7.4 System components: explanation, reasoning, retrieval, tools, agents, uncertainty, verification, human involvement",Uncertainty component,Yes,YES,10,322,3.1,Phase 3C T20
+"S7.4 System components: explanation, reasoning, retrieval, tools, agents, uncertainty, verification, human involvement",Uncertainty component,Class score only,SCORE_ONLY,258,322,80.1,Phase 3C T20
+"S7.4 System components: explanation, reasoning, retrieval, tools, agents, uncertainty, verification, human involvement",Uncertainty component,No,NO,54,322,16.8,Phase 3C T20
+"S7.4 System components: explanation, reasoning, retrieval, tools, agents, uncertainty, verification, human involvement",Abstention option by design,Yes,YES,3,322,0.9,Phase 3C T20
+"S7.4 System components: explanation, reasoning, retrieval, tools, agents, uncertainty, verification, human involvement",Abstention option by design,No,NO,319,322,99.1,Phase 3C T20
+"S7.4 System components: explanation, reasoning, retrieval, tools, agents, uncertainty, verification, human involvement",External-verification component,Yes,YES,8,322,2.5,Phase 3C T20
+"S7.4 System components: explanation, reasoning, retrieval, tools, agents, uncertainty, verification, human involvement",External-verification component,No,NO,314,322,97.5,Phase 3C T20
+"S7.4 System components: explanation, reasoning, retrieval, tools, agents, uncertainty, verification, human involvement",External evidence source at inference,Yes,YES,18,322,5.6,Phase 3C T20
+"S7.4 System components: explanation, reasoning, retrieval, tools, agents, uncertainty, verification, human involvement",External evidence source at inference,No,NO,304,322,94.4,Phase 3C T20
+"S7.4 System components: explanation, reasoning, retrieval, tools, agents, uncertainty, verification, human involvement",Human involvement (multi-valued),None,NONE,237,322,73.6,Phase 3C T20
+"S7.4 System components: explanation, reasoning, retrieval, tools, agents, uncertainty, verification, human involvement",Human involvement (multi-valued),Human annotation only,HUMAN_ANNOTATION_ONLY,55,322,17.1,Phase 3C T20
+"S7.4 System components: explanation, reasoning, retrieval, tools, agents, uncertainty, verification, human involvement",Human involvement (multi-valued),Humans rate outputs,HUMANS_RATE_OUTPUTS,23,322,7.1,Phase 3C T20
+"S7.4 System components: explanation, reasoning, retrieval, tools, agents, uncertainty, verification, human involvement",Human involvement (multi-valued),Humans as detector baseline,HUMANS_AS_DETECTORS_BASELINE,20,322,6.2,Phase 3C T20
+"S7.4 System components: explanation, reasoning, retrieval, tools, agents, uncertainty, verification, human involvement",Human involvement (multi-valued),Humans use the system,HUMANS_USE_SYSTEM,2,322,0.6,Phase 3C T20
+"S7.4 System components: explanation, reasoning, retrieval, tools, agents, uncertainty, verification, human involvement","Auxiliary foundation-model uses (data construction, judging, baselines)",Any auxiliary foundation-model use,ANY_AUXILIARY_FM_USE,295,322,91.6,Phase 3C T20
+"S7.4 System components: explanation, reasoning, retrieval, tools, agents, uncertainty, verification, human involvement","Auxiliary foundation-model uses (data construction, judging, baselines)",None,NONE,27,322,8.4,Phase 3C T20
+S7.5 Publication-year profile,Studies,2023,STUDIES_IN_CORPUS,5,322,1.6,Phase 3C T24
+S7.5 Publication-year profile,Studies,2024,STUDIES_IN_CORPUS,27,322,8.4,Phase 3C T24
+S7.5 Publication-year profile,Studies,2025,STUDIES_IN_CORPUS,119,322,37.0,Phase 3C T24
+S7.5 Publication-year profile,Studies,2026 (PARTIAL_YEAR THROUGH 2026-09-10),STUDIES_IN_CORPUS,171,322,53.1,Phase 3C T24
+S7.5 Publication-year profile,Studies with a specific trust-property claim,2023,ANY_CORE_CLAIM_ROW,0,5,0.0,Phase 3C T24
+S7.5 Publication-year profile,Studies with a specific trust-property claim,2024,ANY_CORE_CLAIM_ROW,6,27,22.2,Phase 3C T24
+S7.5 Publication-year profile,Studies with a specific trust-property claim,2025,ANY_CORE_CLAIM_ROW,49,119,41.2,Phase 3C T24
+S7.5 Publication-year profile,Studies with a specific trust-property claim,2026 (PARTIAL_YEAR THROUGH 2026-09-10),ANY_CORE_CLAIM_ROW,79,171,46.2,Phase 3C T24
+S7.5 Publication-year profile,Studies with an in-construct evaluation,2023,ANY_FAMILY_IN_CONSTRUCT_MEASURED,0,5,0.0,Phase 3C T24
+S7.5 Publication-year profile,Studies with an in-construct evaluation,2024,ANY_FAMILY_IN_CONSTRUCT_MEASURED,2,27,7.4,Phase 3C T24
+S7.5 Publication-year profile,Studies with an in-construct evaluation,2025,ANY_FAMILY_IN_CONSTRUCT_MEASURED,32,119,26.9,Phase 3C T24
+S7.5 Publication-year profile,Studies with an in-construct evaluation,2026 (PARTIAL_YEAR THROUGH 2026-09-10),ANY_FAMILY_IN_CONSTRUCT_MEASURED,52,171,30.4,Phase 3C T24
+S7.5 Publication-year profile,Studies with a directly aligned claim record,2023,ANY_CORE_ALIGNED_CLAIM_ROW,0,5,0.0,Phase 3C T24
+S7.5 Publication-year profile,Studies with a directly aligned claim record,2024,ANY_CORE_ALIGNED_CLAIM_ROW,1,27,3.7,Phase 3C T24
+S7.5 Publication-year profile,Studies with a directly aligned claim record,2025,ANY_CORE_ALIGNED_CLAIM_ROW,17,119,14.3,Phase 3C T24
+S7.5 Publication-year profile,Studies with a directly aligned claim record,2026 (PARTIAL_YEAR THROUGH 2026-09-10),ANY_CORE_ALIGNED_CLAIM_ROW,25,171,14.6,Phase 3C T24
+S7.5 Publication-year profile,Studies testing verdicts under shift,2023,ANY_SHIFT_TESTED,3,5,60.0,Phase 3C T24
+S7.5 Publication-year profile,Studies testing verdicts under shift,2024,ANY_SHIFT_TESTED,21,27,77.8,Phase 3C T24
+S7.5 Publication-year profile,Studies testing verdicts under shift,2025,ANY_SHIFT_TESTED,104,119,87.4,Phase 3C T24
+S7.5 Publication-year profile,Studies testing verdicts under shift,2026 (PARTIAL_YEAR THROUGH 2026-09-10),ANY_SHIFT_TESTED,144,171,84.2,Phase 3C T24
+S7.5 Publication-year profile,Studies with an explanation output,2023,EXPLANATION_COMPONENT_YES_SYSTEM_OUTPUT,1,5,20.0,Phase 3C T24
+S7.5 Publication-year profile,Studies with an explanation output,2024,EXPLANATION_COMPONENT_YES_SYSTEM_OUTPUT,8,27,29.6,Phase 3C T24
+S7.5 Publication-year profile,Studies with an explanation output,2025,EXPLANATION_COMPONENT_YES_SYSTEM_OUTPUT,44,119,37.0,Phase 3C T24
+S7.5 Publication-year profile,Studies with an explanation output,2026 (PARTIAL_YEAR THROUGH 2026-09-10),EXPLANATION_COMPONENT_YES_SYSTEM_OUTPUT,68,171,39.8,Phase 3C T24
+S7.5 Publication-year profile,Studies with a foundation-model encoder (P1),2023,MECHANISM_P1,4,5,80.0,Phase 3C T24
+S7.5 Publication-year profile,Studies with a foundation-model encoder (P1),2024,MECHANISM_P1,22,27,81.5,Phase 3C T24
+S7.5 Publication-year profile,Studies with a foundation-model encoder (P1),2025,MECHANISM_P1,86,119,72.3,Phase 3C T24
+S7.5 Publication-year profile,Studies with a foundation-model encoder (P1),2026 (PARTIAL_YEAR THROUGH 2026-09-10),MECHANISM_P1,119,171,69.6,Phase 3C T24
+S7.5 Publication-year profile,Studies with a multimodal LLM (P3),2023,MECHANISM_P3,1,5,20.0,Phase 3C T24
+S7.5 Publication-year profile,Studies with a multimodal LLM (P3),2024,MECHANISM_P3,8,27,29.6,Phase 3C T24
+S7.5 Publication-year profile,Studies with a multimodal LLM (P3),2025,MECHANISM_P3,40,119,33.6,Phase 3C T24
+S7.5 Publication-year profile,Studies with a multimodal LLM (P3),2026 (PARTIAL_YEAR THROUGH 2026-09-10),MECHANISM_P3,68,171,39.8,Phase 3C T24
+S7.6 Property states,Evidence Grounding,Not present,PROPERTY_NOT_PRESENT,187,322,58.1,Phase 3C T01
+S7.6 Property states,Evidence Grounding,Mentioned only,PROPERTY_MENTIONED_ONLY,24,322,7.5,Phase 3C T01
+S7.6 Property states,Evidence Grounding,"Implemented, not claimed",PROPERTY_IMPLEMENTED_NOT_CLAIMED,18,322,5.6,Phase 3C T01
+S7.6 Property states,Evidence Grounding,"Claimed, without in-construct evaluation",PROPERTY_CLAIMED_NOT_EVALUATED,33,322,10.2,Phase 3C T01
+S7.6 Property states,Evidence Grounding,"Measured, not claimed",PROPERTY_MEASURED_NOT_CLAIMED,0,322,0.0,Phase 3C T01
+S7.6 Property states,Evidence Grounding,Claimed and evaluated in-construct,PROPERTY_EVALUATED,60,322,18.6,Phase 3C T01
+S7.6 Property states,Evidence Grounding,Independently verified,PROPERTY_INDEPENDENTLY_VERIFIED,0,322,0.0,Phase 3C T01
+S7.6 Property states,Explanation–Decision Faithfulness,Not present,PROPERTY_NOT_PRESENT,268,322,83.2,Phase 3C T01
+S7.6 Property states,Explanation–Decision Faithfulness,Mentioned only,PROPERTY_MENTIONED_ONLY,11,322,3.4,Phase 3C T01
+S7.6 Property states,Explanation–Decision Faithfulness,"Implemented, not claimed",PROPERTY_IMPLEMENTED_NOT_CLAIMED,1,322,0.3,Phase 3C T01
+S7.6 Property states,Explanation–Decision Faithfulness,"Claimed, without in-construct evaluation",PROPERTY_CLAIMED_NOT_EVALUATED,39,322,12.1,Phase 3C T01
+S7.6 Property states,Explanation–Decision Faithfulness,"Measured, not claimed",PROPERTY_MEASURED_NOT_CLAIMED,0,322,0.0,Phase 3C T01
+S7.6 Property states,Explanation–Decision Faithfulness,Claimed and evaluated in-construct,PROPERTY_EVALUATED,3,322,0.9,Phase 3C T01
+S7.6 Property states,Explanation–Decision Faithfulness,Independently verified,PROPERTY_INDEPENDENTLY_VERIFIED,0,322,0.0,Phase 3C T01
+S7.6 Property states,Unsupported Explanatory Content,Not present,PROPERTY_NOT_PRESENT,268,322,83.2,Phase 3C T01
+S7.6 Property states,Unsupported Explanatory Content,Mentioned only,PROPERTY_MENTIONED_ONLY,31,322,9.6,Phase 3C T01
+S7.6 Property states,Unsupported Explanatory Content,"Implemented, not claimed",PROPERTY_IMPLEMENTED_NOT_CLAIMED,2,322,0.6,Phase 3C T01
+S7.6 Property states,Unsupported Explanatory Content,"Claimed, without in-construct evaluation",PROPERTY_CLAIMED_NOT_EVALUATED,18,322,5.6,Phase 3C T01
+S7.6 Property states,Unsupported Explanatory Content,"Measured, not claimed",PROPERTY_MEASURED_NOT_CLAIMED,0,322,0.0,Phase 3C T01
+S7.6 Property states,Unsupported Explanatory Content,Claimed and evaluated in-construct,PROPERTY_EVALUATED,3,322,0.9,Phase 3C T01
+S7.6 Property states,Unsupported Explanatory Content,Independently verified,PROPERTY_INDEPENDENTLY_VERIFIED,0,322,0.0,Phase 3C T01
+S7.6 Property states,Predictive Uncertainty,Not present,PROPERTY_NOT_PRESENT,285,322,88.5,Phase 3C T01
+S7.6 Property states,Predictive Uncertainty,Mentioned only,PROPERTY_MENTIONED_ONLY,25,322,7.8,Phase 3C T01
+S7.6 Property states,Predictive Uncertainty,"Implemented, not claimed",PROPERTY_IMPLEMENTED_NOT_CLAIMED,5,322,1.6,Phase 3C T01
+S7.6 Property states,Predictive Uncertainty,"Claimed, without in-construct evaluation",PROPERTY_CLAIMED_NOT_EVALUATED,3,322,0.9,Phase 3C T01
+S7.6 Property states,Predictive Uncertainty,"Measured, not claimed",PROPERTY_MEASURED_NOT_CLAIMED,0,322,0.0,Phase 3C T01
+S7.6 Property states,Predictive Uncertainty,Claimed and evaluated in-construct,PROPERTY_EVALUATED,4,322,1.2,Phase 3C T01
+S7.6 Property states,Predictive Uncertainty,Independently verified,PROPERTY_INDEPENDENTLY_VERIFIED,0,322,0.0,Phase 3C T01
+S7.6 Property states,Probability Calibration,Not present,PROPERTY_NOT_PRESENT,297,322,92.2,Phase 3C T01
+S7.6 Property states,Probability Calibration,Mentioned only,PROPERTY_MENTIONED_ONLY,12,322,3.7,Phase 3C T01
+S7.6 Property states,Probability Calibration,"Implemented, not claimed",PROPERTY_IMPLEMENTED_NOT_CLAIMED,0,322,0.0,Phase 3C T01
+S7.6 Property states,Probability Calibration,"Claimed, without in-construct evaluation",PROPERTY_CLAIMED_NOT_EVALUATED,8,322,2.5,Phase 3C T01
+S7.6 Property states,Probability Calibration,"Measured, not claimed",PROPERTY_MEASURED_NOT_CLAIMED,1,322,0.3,Phase 3C T01
+S7.6 Property states,Probability Calibration,Claimed and evaluated in-construct,PROPERTY_EVALUATED,4,322,1.2,Phase 3C T01
+S7.6 Property states,Probability Calibration,Independently verified,PROPERTY_INDEPENDENTLY_VERIFIED,0,322,0.0,Phase 3C T01
+S7.6 Property states,Abstention and Selective Prediction,Not present,PROPERTY_NOT_PRESENT,313,322,97.2,Phase 3C T01
+S7.6 Property states,Abstention and Selective Prediction,Mentioned only,PROPERTY_MENTIONED_ONLY,3,322,0.9,Phase 3C T01
+S7.6 Property states,Abstention and Selective Prediction,"Implemented, not claimed",PROPERTY_IMPLEMENTED_NOT_CLAIMED,1,322,0.3,Phase 3C T01
+S7.6 Property states,Abstention and Selective Prediction,"Claimed, without in-construct evaluation",PROPERTY_CLAIMED_NOT_EVALUATED,3,322,0.9,Phase 3C T01
+S7.6 Property states,Abstention and Selective Prediction,"Measured, not claimed",PROPERTY_MEASURED_NOT_CLAIMED,0,322,0.0,Phase 3C T01
+S7.6 Property states,Abstention and Selective Prediction,Claimed and evaluated in-construct,PROPERTY_EVALUATED,2,322,0.6,Phase 3C T01
+S7.6 Property states,Abstention and Selective Prediction,Independently verified,PROPERTY_INDEPENDENTLY_VERIFIED,0,322,0.0,Phase 3C T01
+S7.6 Property states,External Verification,Not present,PROPERTY_NOT_PRESENT,306,322,95.0,Phase 3C T01
+S7.6 Property states,External Verification,Mentioned only,PROPERTY_MENTIONED_ONLY,8,322,2.5,Phase 3C T01
+S7.6 Property states,External Verification,"Implemented, not claimed",PROPERTY_IMPLEMENTED_NOT_CLAIMED,1,322,0.3,Phase 3C T01
+S7.6 Property states,External Verification,"Claimed, without in-construct evaluation",PROPERTY_CLAIMED_NOT_EVALUATED,3,322,0.9,Phase 3C T01
+S7.6 Property states,External Verification,"Measured, not claimed",PROPERTY_MEASURED_NOT_CLAIMED,0,322,0.0,Phase 3C T01
+S7.6 Property states,External Verification,Claimed and evaluated in-construct,PROPERTY_EVALUATED,4,322,1.2,Phase 3C T01
+S7.6 Property states,External Verification,Independently verified,PROPERTY_INDEPENDENTLY_VERIFIED,0,322,0.0,Phase 3C T01
+S7.6 Property states,Retrieval- and Tool-Supported Evidence Use,Not present,PROPERTY_NOT_PRESENT,293,322,91.0,Phase 3C T01
+S7.6 Property states,Retrieval- and Tool-Supported Evidence Use,Mentioned only,PROPERTY_MENTIONED_ONLY,8,322,2.5,Phase 3C T01
+S7.6 Property states,Retrieval- and Tool-Supported Evidence Use,"Implemented, not claimed",PROPERTY_IMPLEMENTED_NOT_CLAIMED,9,322,2.8,Phase 3C T01
+S7.6 Property states,Retrieval- and Tool-Supported Evidence Use,"Claimed, without in-construct evaluation",PROPERTY_CLAIMED_NOT_EVALUATED,3,322,0.9,Phase 3C T01
+S7.6 Property states,Retrieval- and Tool-Supported Evidence Use,"Measured, not claimed",PROPERTY_MEASURED_NOT_CLAIMED,0,322,0.0,Phase 3C T01
+S7.6 Property states,Retrieval- and Tool-Supported Evidence Use,Claimed and evaluated in-construct,PROPERTY_EVALUATED,9,322,2.8,Phase 3C T01
+S7.6 Property states,Retrieval- and Tool-Supported Evidence Use,Independently verified,PROPERTY_INDEPENDENTLY_VERIFIED,0,322,0.0,Phase 3C T01
+S7.6 Property states,Human Auditability and Escalation,Not present,PROPERTY_NOT_PRESENT,258,322,80.1,Phase 3C T01
+S7.6 Property states,Human Auditability and Escalation,Mentioned only,PROPERTY_MENTIONED_ONLY,50,322,15.5,Phase 3C T01
+S7.6 Property states,Human Auditability and Escalation,"Implemented, not claimed",PROPERTY_IMPLEMENTED_NOT_CLAIMED,0,322,0.0,Phase 3C T01
+S7.6 Property states,Human Auditability and Escalation,"Claimed, without in-construct evaluation",PROPERTY_CLAIMED_NOT_EVALUATED,10,322,3.1,Phase 3C T01
+S7.6 Property states,Human Auditability and Escalation,"Measured, not claimed",PROPERTY_MEASURED_NOT_CLAIMED,0,322,0.0,Phase 3C T01
+S7.6 Property states,Human Auditability and Escalation,Claimed and evaluated in-construct,PROPERTY_EVALUATED,4,322,1.2,Phase 3C T01
+S7.6 Property states,Human Auditability and Escalation,Independently verified,PROPERTY_INDEPENDENTLY_VERIFIED,0,322,0.0,Phase 3C T01
+S7.6 Property states,Explanation and Evidence Robustness Under Shift,Not present,PROPERTY_NOT_PRESENT,283,322,87.9,Phase 3C T01
+S7.6 Property states,Explanation and Evidence Robustness Under Shift,Mentioned only,PROPERTY_MENTIONED_ONLY,9,322,2.8,Phase 3C T01
+S7.6 Property states,Explanation and Evidence Robustness Under Shift,"Implemented, not claimed",PROPERTY_IMPLEMENTED_NOT_CLAIMED,0,322,0.0,Phase 3C T01
+S7.6 Property states,Explanation and Evidence Robustness Under Shift,"Claimed, without in-construct evaluation",PROPERTY_CLAIMED_NOT_EVALUATED,10,322,3.1,Phase 3C T01
+S7.6 Property states,Explanation and Evidence Robustness Under Shift,"Measured, not claimed",PROPERTY_MEASURED_NOT_CLAIMED,2,322,0.6,Phase 3C T01
+S7.6 Property states,Explanation and Evidence Robustness Under Shift,Claimed and evaluated in-construct,PROPERTY_EVALUATED,18,322,5.6,Phase 3C T01
+S7.6 Property states,Explanation and Evidence Robustness Under Shift,Independently verified,PROPERTY_INDEPENDENTLY_VERIFIED,0,322,0.0,Phase 3C T01
+S7.7 Verdict shift,SHIFT_FLAG / generator_shift_tested,YES,generator_shift_tested,205,322,63.7,Phase 3C T18
+S7.7 Verdict shift,SHIFT_FLAG / generator_shift_tested,NO,generator_shift_tested,33,322,10.2,Phase 3C T18
+S7.7 Verdict shift,SHIFT_FLAG / generator_shift_tested,NOT_APPLICABLE,generator_shift_tested,39,322,12.1,Phase 3C T18
+S7.7 Verdict shift,SHIFT_FLAG / generator_shift_tested,UNCLEAR,generator_shift_tested,45,322,14.0,Phase 3C T18
+S7.7 Verdict shift,SHIFT_FLAG / dataset_shift_tested,YES,dataset_shift_tested,209,322,64.9,Phase 3C T18
+S7.7 Verdict shift,SHIFT_FLAG / dataset_shift_tested,NO,dataset_shift_tested,64,322,19.9,Phase 3C T18
+S7.7 Verdict shift,SHIFT_FLAG / dataset_shift_tested,NOT_APPLICABLE,dataset_shift_tested,37,322,11.5,Phase 3C T18
+S7.7 Verdict shift,SHIFT_FLAG / dataset_shift_tested,UNCLEAR,dataset_shift_tested,12,322,3.7,Phase 3C T18
+S7.7 Verdict shift,SHIFT_FLAG / domain_shift_tested,YES,domain_shift_tested,42,322,13.0,Phase 3C T18
+S7.7 Verdict shift,SHIFT_FLAG / domain_shift_tested,NO,domain_shift_tested,266,322,82.6,Phase 3C T18
+S7.7 Verdict shift,SHIFT_FLAG / domain_shift_tested,NOT_APPLICABLE,domain_shift_tested,1,322,0.3,Phase 3C T18
+S7.7 Verdict shift,SHIFT_FLAG / domain_shift_tested,UNCLEAR,domain_shift_tested,13,322,4.0,Phase 3C T18
+S7.7 Verdict shift,SHIFT_FLAG / corruption_shift_tested,YES,corruption_shift_tested,130,322,40.4,Phase 3C T18
+S7.7 Verdict shift,SHIFT_FLAG / corruption_shift_tested,NO,corruption_shift_tested,191,322,59.3,Phase 3C T18
+S7.7 Verdict shift,SHIFT_FLAG / corruption_shift_tested,NOT_APPLICABLE,corruption_shift_tested,0,322,0.0,Phase 3C T18
+S7.7 Verdict shift,SHIFT_FLAG / corruption_shift_tested,UNCLEAR,corruption_shift_tested,1,322,0.3,Phase 3C T18
+S7.7 Verdict shift,SHIFT_FLAG / adversarial_shift_tested,YES,adversarial_shift_tested,10,322,3.1,Phase 3C T18
+S7.7 Verdict shift,SHIFT_FLAG / adversarial_shift_tested,NO,adversarial_shift_tested,308,322,95.7,Phase 3C T18
+S7.7 Verdict shift,SHIFT_FLAG / adversarial_shift_tested,NOT_APPLICABLE,adversarial_shift_tested,0,322,0.0,Phase 3C T18
+S7.7 Verdict shift,SHIFT_FLAG / adversarial_shift_tested,UNCLEAR,adversarial_shift_tested,4,322,1.2,Phase 3C T18
+S7.7 Verdict shift,SHIFT_FLAG / other_shift_tested,YES,other_shift_tested,21,322,6.5,Phase 3C T18
+S7.7 Verdict shift,SHIFT_FLAG / other_shift_tested,NO,other_shift_tested,301,322,93.5,Phase 3C T18
+S7.7 Verdict shift,SHIFT_FLAG / other_shift_tested,NOT_APPLICABLE,other_shift_tested,0,322,0.0,Phase 3C T18
+S7.7 Verdict shift,SHIFT_FLAG / other_shift_tested,UNCLEAR,other_shift_tested,0,322,0.0,Phase 3C T18
+S7.7 Verdict shift,ANY_SHIFT_TESTED / any of six flags = YES,YES,any of six flags = YES,272,322,84.5,Phase 3C T18
+S7.7 Verdict shift,N_SHIFT_TYPES_YES / number of flags = YES,0,number of flags = YES,50,322,15.5,Phase 3C T18
+S7.7 Verdict shift,N_SHIFT_TYPES_YES / number of flags = YES,1,number of flags = YES,63,322,19.6,Phase 3C T18
+S7.7 Verdict shift,N_SHIFT_TYPES_YES / number of flags = YES,2,number of flags = YES,99,322,30.7,Phase 3C T18
+S7.7 Verdict shift,N_SHIFT_TYPES_YES / number of flags = YES,3,number of flags = YES,87,322,27.0,Phase 3C T18
+S7.7 Verdict shift,N_SHIFT_TYPES_YES / number of flags = YES,4,number of flags = YES,21,322,6.5,Phase 3C T18
+S7.7 Verdict shift,N_SHIFT_TYPES_YES / number of flags = YES,5,number of flags = YES,1,322,0.3,Phase 3C T18
+S7.7 Verdict shift,N_SHIFT_TYPES_YES / number of flags = YES,6,number of flags = YES,1,322,0.3,Phase 3C T18
+S7.7 Verdict shift,EVALUATION_SETTING / evaluation_setting,IN_DISTRIBUTION_EVALUATION,evaluation_setting,235,322,73.0,Phase 3C T18
+S7.7 Verdict shift,EVALUATION_SETTING / evaluation_setting,HELD_OUT_SHIFT_PROTOCOL,evaluation_setting,255,322,79.2,Phase 3C T18
+S7.7 Verdict shift,EVALUATION_SETTING / evaluation_setting,ZERO_SHOT_WITHOUT_TASK_TRAINING,evaluation_setting,54,322,16.8,Phase 3C T18
+S7.7 Verdict shift,EVALUATION_SETTING / evaluation_setting,BENCHMARK_OF_EXISTING_MODELS,evaluation_setting,63,322,19.6,Phase 3C T18
+S7.7 Verdict shift,EVALUATION_SETTING / evaluation_setting,HUMAN_SUBJECT_EVALUATION,evaluation_setting,39,322,12.1,Phase 3C T18
+S7.7 Verdict shift,EVALUATION_SETTING / evaluation_setting,IN_THE_WILD_OR_DEPLOYMENT,evaluation_setting,34,322,10.6,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F01,NONE,F01,120,160,75.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F01,GENERATOR_SHIFT,F01,22,160,13.8,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F01,DATASET_SHIFT,F01,23,160,14.4,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F01,DOMAIN_SHIFT,F01,1,160,0.6,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F01,CORRUPTION_OR_POSTPROCESSING,F01,12,160,7.5,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F01,ADVERSARIAL,F01,1,160,0.6,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F01,OTHER_OPEN_WORLD,F01,2,160,1.2,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F01,UNCLEAR,F01,0,160,0.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F02,NONE,F02,43,51,84.3,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F02,GENERATOR_SHIFT,F02,7,51,13.7,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F02,DATASET_SHIFT,F02,1,51,2.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F02,DOMAIN_SHIFT,F02,2,51,3.9,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F02,CORRUPTION_OR_POSTPROCESSING,F02,0,51,0.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F02,ADVERSARIAL,F02,0,51,0.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F02,OTHER_OPEN_WORLD,F02,0,51,0.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F02,UNCLEAR,F02,0,51,0.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F03,NONE,F03,23,28,82.1,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F03,GENERATOR_SHIFT,F03,3,28,10.7,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F03,DATASET_SHIFT,F03,1,28,3.6,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F03,DOMAIN_SHIFT,F03,0,28,0.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F03,CORRUPTION_OR_POSTPROCESSING,F03,0,28,0.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F03,ADVERSARIAL,F03,1,28,3.6,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F03,OTHER_OPEN_WORLD,F03,0,28,0.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F03,UNCLEAR,F03,0,28,0.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F04,NONE,F04,4,12,33.3,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F04,GENERATOR_SHIFT,F04,5,12,41.7,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F04,DATASET_SHIFT,F04,7,12,58.3,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F04,DOMAIN_SHIFT,F04,0,12,0.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F04,CORRUPTION_OR_POSTPROCESSING,F04,0,12,0.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F04,ADVERSARIAL,F04,0,12,0.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F04,OTHER_OPEN_WORLD,F04,2,12,16.7,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F04,UNCLEAR,F04,0,12,0.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F05,NONE,F05,6,17,35.3,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F05,GENERATOR_SHIFT,F05,8,17,47.1,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F05,DATASET_SHIFT,F05,6,17,35.3,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F05,DOMAIN_SHIFT,F05,1,17,5.9,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F05,CORRUPTION_OR_POSTPROCESSING,F05,1,17,5.9,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F05,ADVERSARIAL,F05,0,17,0.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F05,OTHER_OPEN_WORLD,F05,0,17,0.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F05,UNCLEAR,F05,0,17,0.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F06,NONE,F06,3,5,60.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F06,GENERATOR_SHIFT,F06,0,5,0.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F06,DATASET_SHIFT,F06,2,5,40.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F06,DOMAIN_SHIFT,F06,0,5,0.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F06,CORRUPTION_OR_POSTPROCESSING,F06,0,5,0.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F06,ADVERSARIAL,F06,0,5,0.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F06,OTHER_OPEN_WORLD,F06,0,5,0.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F06,UNCLEAR,F06,0,5,0.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F07,NONE,F07,9,9,100.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F07,GENERATOR_SHIFT,F07,0,9,0.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F07,DATASET_SHIFT,F07,0,9,0.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F07,DOMAIN_SHIFT,F07,0,9,0.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F07,CORRUPTION_OR_POSTPROCESSING,F07,0,9,0.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F07,ADVERSARIAL,F07,0,9,0.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F07,OTHER_OPEN_WORLD,F07,0,9,0.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F07,UNCLEAR,F07,0,9,0.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F08,NONE,F08,12,16,75.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F08,GENERATOR_SHIFT,F08,3,16,18.8,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F08,DATASET_SHIFT,F08,1,16,6.2,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F08,DOMAIN_SHIFT,F08,0,16,0.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F08,CORRUPTION_OR_POSTPROCESSING,F08,0,16,0.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F08,ADVERSARIAL,F08,0,16,0.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F08,OTHER_OPEN_WORLD,F08,0,16,0.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F08,UNCLEAR,F08,0,16,0.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F09,NONE,F09,15,16,93.8,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F09,GENERATOR_SHIFT,F09,1,16,6.2,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F09,DATASET_SHIFT,F09,0,16,0.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F09,DOMAIN_SHIFT,F09,0,16,0.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F09,CORRUPTION_OR_POSTPROCESSING,F09,0,16,0.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F09,ADVERSARIAL,F09,0,16,0.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F09,OTHER_OPEN_WORLD,F09,0,16,0.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F09,UNCLEAR,F09,0,16,0.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F10,NONE,F10,2,39,5.1,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F10,GENERATOR_SHIFT,F10,16,39,41.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F10,DATASET_SHIFT,F10,12,39,30.8,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F10,DOMAIN_SHIFT,F10,2,39,5.1,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F10,CORRUPTION_OR_POSTPROCESSING,F10,15,39,38.5,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F10,ADVERSARIAL,F10,1,39,2.6,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F10,OTHER_OPEN_WORLD,F10,1,39,2.6,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / F10,UNCLEAR,F10,0,39,0.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / ALL_CORE_F01_F10,NONE,ALL_CORE_F01_F10,237,353,67.1,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / ALL_CORE_F01_F10,GENERATOR_SHIFT,ALL_CORE_F01_F10,65,353,18.4,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / ALL_CORE_F01_F10,DATASET_SHIFT,ALL_CORE_F01_F10,53,353,15.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / ALL_CORE_F01_F10,DOMAIN_SHIFT,ALL_CORE_F01_F10,6,353,1.7,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / ALL_CORE_F01_F10,CORRUPTION_OR_POSTPROCESSING,ALL_CORE_F01_F10,28,353,7.9,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / ALL_CORE_F01_F10,ADVERSARIAL,ALL_CORE_F01_F10,3,353,0.8,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / ALL_CORE_F01_F10,OTHER_OPEN_WORLD,ALL_CORE_F01_F10,5,353,1.4,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / ALL_CORE_F01_F10,UNCLEAR,ALL_CORE_F01_F10,0,353,0.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / N1,NONE,N1,140,159,88.1,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / N1,GENERATOR_SHIFT,N1,12,159,7.5,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / N1,DATASET_SHIFT,N1,11,159,6.9,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / N1,DOMAIN_SHIFT,N1,1,159,0.6,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / N1,CORRUPTION_OR_POSTPROCESSING,N1,0,159,0.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / N1,ADVERSARIAL,N1,0,159,0.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / N1,OTHER_OPEN_WORLD,N1,0,159,0.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / N1,UNCLEAR,N1,1,159,0.6,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / N2,NONE,N2,70,84,83.3,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / N2,GENERATOR_SHIFT,N2,5,84,6.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / N2,DATASET_SHIFT,N2,7,84,8.3,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / N2,DOMAIN_SHIFT,N2,1,84,1.2,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / N2,CORRUPTION_OR_POSTPROCESSING,N2,4,84,4.8,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / N2,ADVERSARIAL,N2,0,84,0.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / N2,OTHER_OPEN_WORLD,N2,2,84,2.4,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / N2,UNCLEAR,N2,0,84,0.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / N3,NONE,N3,6,74,8.1,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / N3,GENERATOR_SHIFT,N3,32,74,43.2,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / N3,DATASET_SHIFT,N3,33,74,44.6,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / N3,DOMAIN_SHIFT,N3,4,74,5.4,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / N3,CORRUPTION_OR_POSTPROCESSING,N3,22,74,29.7,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / N3,ADVERSARIAL,N3,1,74,1.4,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / N3,OTHER_OPEN_WORLD,N3,2,74,2.7,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / N3,UNCLEAR,N3,1,74,1.4,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / N4,NONE,N4,15,37,40.5,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / N4,GENERATOR_SHIFT,N4,12,37,32.4,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / N4,DATASET_SHIFT,N4,8,37,21.6,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / N4,DOMAIN_SHIFT,N4,0,37,0.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / N4,CORRUPTION_OR_POSTPROCESSING,N4,6,37,16.2,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / N4,ADVERSARIAL,N4,2,37,5.4,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / N4,OTHER_OPEN_WORLD,N4,1,37,2.7,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / N4,UNCLEAR,N4,0,37,0.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / ALL_NONCORE_N1_N4,NONE,ALL_NONCORE_N1_N4,231,354,65.3,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / ALL_NONCORE_N1_N4,GENERATOR_SHIFT,ALL_NONCORE_N1_N4,61,354,17.2,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / ALL_NONCORE_N1_N4,DATASET_SHIFT,ALL_NONCORE_N1_N4,59,354,16.7,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / ALL_NONCORE_N1_N4,DOMAIN_SHIFT,ALL_NONCORE_N1_N4,6,354,1.7,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / ALL_NONCORE_N1_N4,CORRUPTION_OR_POSTPROCESSING,ALL_NONCORE_N1_N4,32,354,9.0,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / ALL_NONCORE_N1_N4,ADVERSARIAL,ALL_NONCORE_N1_N4,3,354,0.8,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / ALL_NONCORE_N1_N4,OTHER_OPEN_WORLD,ALL_NONCORE_N1_N4,5,354,1.4,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / ALL_NONCORE_N1_N4,UNCLEAR,ALL_NONCORE_N1_N4,2,354,0.6,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / ALL_ROWS,NONE,ALL_ROWS,468,707,66.2,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / ALL_ROWS,GENERATOR_SHIFT,ALL_ROWS,126,707,17.8,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / ALL_ROWS,DATASET_SHIFT,ALL_ROWS,112,707,15.8,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / ALL_ROWS,DOMAIN_SHIFT,ALL_ROWS,12,707,1.7,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / ALL_ROWS,CORRUPTION_OR_POSTPROCESSING,ALL_ROWS,60,707,8.5,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / ALL_ROWS,ADVERSARIAL,ALL_ROWS,6,707,0.8,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / ALL_ROWS,OTHER_OPEN_WORLD,ALL_ROWS,10,707,1.4,Phase 3C T18
+S7.7 Verdict shift,ROW_SHIFT_CONDITION / ALL_ROWS,UNCLEAR,ALL_ROWS,2,707,0.3,Phase 3C T18
+S7.8 Claims by mechanism,ANY_FAMILY_STATE_CLAIMED,P1,ANY_FAMILY_STATE_CLAIMED,70,231,30.3,Phase 3C T21
+S7.8 Claims by mechanism,ANY_FAMILY_IN_CONSTRUCT_MEASURED,P1,ANY_FAMILY_IN_CONSTRUCT_MEASURED,42,231,18.2,Phase 3C T21
+S7.8 Claims by mechanism,ANY_FAMILY_STATE_CLAIMED,P2,ANY_FAMILY_STATE_CLAIMED,19,69,27.5,Phase 3C T21
+S7.8 Claims by mechanism,ANY_FAMILY_IN_CONSTRUCT_MEASURED,P2,ANY_FAMILY_IN_CONSTRUCT_MEASURED,7,69,10.1,Phase 3C T21
+S7.8 Claims by mechanism,ANY_FAMILY_STATE_CLAIMED,P3,ANY_FAMILY_STATE_CLAIMED,84,117,71.8,Phase 3C T21
+S7.8 Claims by mechanism,ANY_FAMILY_IN_CONSTRUCT_MEASURED,P3,ANY_FAMILY_IN_CONSTRUCT_MEASURED,58,117,49.6,Phase 3C T21
+S7.8 Claims by mechanism,ANY_FAMILY_STATE_CLAIMED,P4,ANY_FAMILY_STATE_CLAIMED,20,22,90.9,Phase 3C T21
+S7.8 Claims by mechanism,ANY_FAMILY_IN_CONSTRUCT_MEASURED,P4,ANY_FAMILY_IN_CONSTRUCT_MEASURED,13,22,59.1,Phase 3C T21
+S7.8 Claims by mechanism,ANY_FAMILY_STATE_CLAIMED,P5,ANY_FAMILY_STATE_CLAIMED,13,16,81.2,Phase 3C T21
+S7.8 Claims by mechanism,ANY_FAMILY_IN_CONSTRUCT_MEASURED,P5,ANY_FAMILY_IN_CONSTRUCT_MEASURED,11,16,68.8,Phase 3C T21
+S7.8 Claims by mechanism,ANY_FAMILY_STATE_CLAIMED,P6,ANY_FAMILY_STATE_CLAIMED,7,7,100.0,Phase 3C T21
+S7.8 Claims by mechanism,ANY_FAMILY_IN_CONSTRUCT_MEASURED,P6,ANY_FAMILY_IN_CONSTRUCT_MEASURED,5,7,71.4,Phase 3C T21
+S7.8 Claims by mechanism,ANY_FAMILY_STATE_CLAIMED,P7,ANY_FAMILY_STATE_CLAIMED,8,8,100.0,Phase 3C T21
+S7.8 Claims by mechanism,ANY_FAMILY_IN_CONSTRUCT_MEASURED,P7,ANY_FAMILY_IN_CONSTRUCT_MEASURED,7,8,87.5,Phase 3C T21
+S7.8 Claims by mechanism,ANY_FAMILY_STATE_CLAIMED,P8_TEXT_LLM,ANY_FAMILY_STATE_CLAIMED,5,7,71.4,Phase 3C T21
+S7.8 Claims by mechanism,ANY_FAMILY_IN_CONSTRUCT_MEASURED,P8_TEXT_LLM,ANY_FAMILY_IN_CONSTRUCT_MEASURED,3,7,42.9,Phase 3C T21
+S7.9 Coding confidence,STUDY / ALL,MEDIUM,MEDIUM,303,322,94.1,Phase 3C T29
+S7.9 Coding confidence,STUDY / ALL,HIGH,HIGH,19,322,5.9,Phase 3C T29
+S7.9 Coding confidence,ROW / F01,HIGH,HIGH,26,160,16.2,Phase 3C T29
+S7.9 Coding confidence,ROW / F01,MEDIUM,MEDIUM,119,160,74.4,Phase 3C T29
+S7.9 Coding confidence,ROW / F01,LOW,LOW,15,160,9.4,Phase 3C T29
+S7.9 Coding confidence,ROW / F02,HIGH,HIGH,1,51,2.0,Phase 3C T29
+S7.9 Coding confidence,ROW / F02,MEDIUM,MEDIUM,40,51,78.4,Phase 3C T29
+S7.9 Coding confidence,ROW / F02,LOW,LOW,10,51,19.6,Phase 3C T29
+S7.9 Coding confidence,ROW / F03,HIGH,HIGH,3,28,10.7,Phase 3C T29
+S7.9 Coding confidence,ROW / F03,MEDIUM,MEDIUM,16,28,57.1,Phase 3C T29
+S7.9 Coding confidence,ROW / F03,LOW,LOW,9,28,32.1,Phase 3C T29
+S7.9 Coding confidence,ROW / F04,HIGH,HIGH,0,12,0.0,Phase 3C T29
+S7.9 Coding confidence,ROW / F04,MEDIUM,MEDIUM,12,12,100.0,Phase 3C T29
+S7.9 Coding confidence,ROW / F04,LOW,LOW,0,12,0.0,Phase 3C T29
+S7.9 Coding confidence,ROW / F05,HIGH,HIGH,2,17,11.8,Phase 3C T29
+S7.9 Coding confidence,ROW / F05,MEDIUM,MEDIUM,10,17,58.8,Phase 3C T29
+S7.9 Coding confidence,ROW / F05,LOW,LOW,5,17,29.4,Phase 3C T29
+S7.9 Coding confidence,ROW / F06,HIGH,HIGH,0,5,0.0,Phase 3C T29
+S7.9 Coding confidence,ROW / F06,MEDIUM,MEDIUM,3,5,60.0,Phase 3C T29
+S7.9 Coding confidence,ROW / F06,LOW,LOW,2,5,40.0,Phase 3C T29
+S7.9 Coding confidence,ROW / F07,HIGH,HIGH,0,9,0.0,Phase 3C T29
+S7.9 Coding confidence,ROW / F07,MEDIUM,MEDIUM,8,9,88.9,Phase 3C T29
+S7.9 Coding confidence,ROW / F07,LOW,LOW,1,9,11.1,Phase 3C T29
+S7.9 Coding confidence,ROW / F08,HIGH,HIGH,1,16,6.2,Phase 3C T29
+S7.9 Coding confidence,ROW / F08,MEDIUM,MEDIUM,15,16,93.8,Phase 3C T29
+S7.9 Coding confidence,ROW / F08,LOW,LOW,0,16,0.0,Phase 3C T29
+S7.9 Coding confidence,ROW / F09,HIGH,HIGH,0,16,0.0,Phase 3C T29
+S7.9 Coding confidence,ROW / F09,MEDIUM,MEDIUM,14,16,87.5,Phase 3C T29
+S7.9 Coding confidence,ROW / F09,LOW,LOW,2,16,12.5,Phase 3C T29
+S7.9 Coding confidence,ROW / F10,HIGH,HIGH,0,39,0.0,Phase 3C T29
+S7.9 Coding confidence,ROW / F10,MEDIUM,MEDIUM,35,39,89.7,Phase 3C T29
+S7.9 Coding confidence,ROW / F10,LOW,LOW,4,39,10.3,Phase 3C T29
+S7.9 Coding confidence,ROW / ALL_CORE_F01_F10,HIGH,HIGH,33,353,9.3,Phase 3C T29
+S7.9 Coding confidence,ROW / ALL_CORE_F01_F10,MEDIUM,MEDIUM,272,353,77.1,Phase 3C T29
+S7.9 Coding confidence,ROW / ALL_CORE_F01_F10,LOW,LOW,48,353,13.6,Phase 3C T29
+S7.9 Coding confidence,ROW / N1,HIGH,HIGH,24,159,15.1,Phase 3C T29
+S7.9 Coding confidence,ROW / N1,MEDIUM,MEDIUM,124,159,78.0,Phase 3C T29
+S7.9 Coding confidence,ROW / N1,LOW,LOW,11,159,6.9,Phase 3C T29
+S7.9 Coding confidence,ROW / N2,HIGH,HIGH,5,84,6.0,Phase 3C T29
+S7.9 Coding confidence,ROW / N2,MEDIUM,MEDIUM,69,84,82.1,Phase 3C T29
+S7.9 Coding confidence,ROW / N2,LOW,LOW,10,84,11.9,Phase 3C T29
+S7.9 Coding confidence,ROW / N3,HIGH,HIGH,1,74,1.4,Phase 3C T29
+S7.9 Coding confidence,ROW / N3,MEDIUM,MEDIUM,64,74,86.5,Phase 3C T29
+S7.9 Coding confidence,ROW / N3,LOW,LOW,9,74,12.2,Phase 3C T29
+S7.9 Coding confidence,ROW / N4,HIGH,HIGH,2,37,5.4,Phase 3C T29
+S7.9 Coding confidence,ROW / N4,MEDIUM,MEDIUM,33,37,89.2,Phase 3C T29
+S7.9 Coding confidence,ROW / N4,LOW,LOW,2,37,5.4,Phase 3C T29
+S7.9 Coding confidence,ROW / ALL_NONCORE_N1_N4,HIGH,HIGH,32,354,9.0,Phase 3C T29
+S7.9 Coding confidence,ROW / ALL_NONCORE_N1_N4,MEDIUM,MEDIUM,290,354,81.9,Phase 3C T29
+S7.9 Coding confidence,ROW / ALL_NONCORE_N1_N4,LOW,LOW,32,354,9.0,Phase 3C T29
+S7.9 Coding confidence,ROW / ALL_ROWS,HIGH,HIGH,65,707,9.2,Phase 3C T29
+S7.9 Coding confidence,ROW / ALL_ROWS,MEDIUM,MEDIUM,562,707,79.5,Phase 3C T29
+S7.9 Coding confidence,ROW / ALL_ROWS,LOW,LOW,80,707,11.3,Phase 3C T29
+S7.9 Coding confidence,STUDY / ALL,human_verification_status=NOT_HUMAN_VERIFIED,human_verification_status=NOT_HUMAN_VERIFIED,322,322,100.0,Phase 3C T29

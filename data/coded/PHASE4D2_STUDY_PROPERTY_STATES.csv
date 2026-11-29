@@ -1,0 +1,323 @@
+DFM_ID,Evidence Grounding,Explanation–Decision Faithfulness,Unsupported Explanatory Content,Predictive Uncertainty,Probability Calibration,Abstention and Selective Prediction,External Verification,Retrieval- and Tool-Supported Evidence Use,Human Auditability and Escalation,Explanation and Evidence Robustness Under Shift
+DFM-0001,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0002,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0003,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0004,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0005,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0006,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0007,Mentioned only,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0008,Claimed and evaluated in-construct,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0009,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0010,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0011,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0012,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0013,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0014,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0015,Mentioned only,Not present,"Claimed, without in-construct evaluation",Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0016,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Mentioned only,Not present
+DFM-0017,Not present,Not present,Not present,Not present,Mentioned only,Not present,Not present,Not present,Not present,Not present
+DFM-0018,"Claimed, without in-construct evaluation","Claimed, without in-construct evaluation",Mentioned only,Not present,Not present,Not present,Not present,Not present,Mentioned only,Not present
+DFM-0019,Not present,Not present,Not present,Mentioned only,Not present,Not present,Not present,Mentioned only,Not present,Not present
+DFM-0020,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0021,Not present,Not present,Not present,Not present,"Measured, not claimed",Not present,Not present,Not present,Not present,Not present
+DFM-0022,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0023,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Mentioned only,Not present,Not present
+DFM-0024,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0025,Mentioned only,"Claimed, without in-construct evaluation",Not present,Not present,Not present,Not present,Not present,Not present,Not present,Mentioned only
+DFM-0026,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0027,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0028,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0029,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0030,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0031,Not present,Not present,"Claimed, without in-construct evaluation",Not present,Not present,Not present,"Claimed, without in-construct evaluation","Claimed, without in-construct evaluation",Not present,Not present
+DFM-0032,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0033,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0034,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0035,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0036,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0037,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0038,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0039,Mentioned only,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0040,"Claimed, without in-construct evaluation",Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0041,"Implemented, not claimed",Not present,Mentioned only,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0042,Mentioned only,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0043,Claimed and evaluated in-construct,Mentioned only,Not present,Not present,Not present,Not present,Not present,Not present,Mentioned only,Not present
+DFM-0044,"Implemented, not claimed",Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0045,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0046,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0047,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0048,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0049,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0050,Not present,Not present,Mentioned only,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0051,"Claimed, without in-construct evaluation","Claimed, without in-construct evaluation",Mentioned only,Mentioned only,Not present,"Claimed, without in-construct evaluation",Mentioned only,Not present,Mentioned only,Not present
+DFM-0052,Claimed and evaluated in-construct,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Claimed and evaluated in-construct
+DFM-0053,"Claimed, without in-construct evaluation",Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0054,Claimed and evaluated in-construct,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Mentioned only
+DFM-0055,"Claimed, without in-construct evaluation","Claimed, without in-construct evaluation",Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0056,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0057,Claimed and evaluated in-construct,"Claimed, without in-construct evaluation","Claimed, without in-construct evaluation",Not present,Not present,Not present,Not present,Mentioned only,Mentioned only,Not present
+DFM-0058,Claimed and evaluated in-construct,Not present,Mentioned only,Not present,Not present,Not present,Not present,Not present,Not present,"Measured, not claimed"
+DFM-0059,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0060,Claimed and evaluated in-construct,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0061,Claimed and evaluated in-construct,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Claimed and evaluated in-construct
+DFM-0062,Not present,Not present,Not present,Not present,Mentioned only,Not present,Not present,Not present,Mentioned only,Not present
+DFM-0063,"Claimed, without in-construct evaluation","Claimed, without in-construct evaluation",Mentioned only,Not present,Not present,Not present,Not present,Not present,Mentioned only,Not present
+DFM-0064,Claimed and evaluated in-construct,Not present,Not present,Not present,Not present,Not present,Not present,Not present,"Claimed, without in-construct evaluation",Claimed and evaluated in-construct
+DFM-0065,"Implemented, not claimed",Not present,Not present,"Implemented, not claimed","Claimed, without in-construct evaluation",Not present,"Claimed, without in-construct evaluation",Not present,Claimed and evaluated in-construct,Not present
+DFM-0066,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0067,Not present,Not present,Mentioned only,Not present,Not present,Not present,Not present,Claimed and evaluated in-construct,Not present,Not present
+DFM-0068,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0069,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0070,Mentioned only,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0071,Mentioned only,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0072,Mentioned only,"Claimed, without in-construct evaluation",Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0073,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0074,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0075,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0076,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0077,Claimed and evaluated in-construct,"Claimed, without in-construct evaluation","Claimed, without in-construct evaluation",Not present,Not present,Not present,Not present,Not present,Mentioned only,"Claimed, without in-construct evaluation"
+DFM-0078,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0079,"Claimed, without in-construct evaluation","Claimed, without in-construct evaluation",Not present,Not present,Not present,Not present,Not present,Claimed and evaluated in-construct,Mentioned only,Not present
+DFM-0080,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0081,"Claimed, without in-construct evaluation",Not present,Mentioned only,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0082,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0083,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0084,Not present,Not present,Not present,Not present,Not present,Not present,Not present,"Implemented, not claimed",Not present,Not present
+DFM-0085,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0086,Mentioned only,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0087,Not present,"Claimed, without in-construct evaluation",Not present,Mentioned only,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0088,"Claimed, without in-construct evaluation",Not present,Mentioned only,Not present,Not present,Not present,Not present,Not present,Mentioned only,"Claimed, without in-construct evaluation"
+DFM-0089,Mentioned only,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0090,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0091,"Claimed, without in-construct evaluation","Claimed, without in-construct evaluation",Not present,Not present,Not present,Not present,Not present,Not present,Claimed and evaluated in-construct,Not present
+DFM-0092,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0093,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0094,Claimed and evaluated in-construct,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Mentioned only,Not present
+DFM-0095,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0096,"Implemented, not claimed",Not present,Not present,Not present,Not present,Not present,Claimed and evaluated in-construct,"Implemented, not claimed",Mentioned only,Not present
+DFM-0097,"Claimed, without in-construct evaluation",Not present,Not present,Mentioned only,Not present,Not present,Not present,"Implemented, not claimed",Mentioned only,Not present
+DFM-0098,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0099,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0100,"Implemented, not claimed",Not present,Mentioned only,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0101,Claimed and evaluated in-construct,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Mentioned only,Not present
+DFM-0102,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0103,Claimed and evaluated in-construct,Not present,"Claimed, without in-construct evaluation",Not present,Not present,Not present,Not present,Not present,Not present,Claimed and evaluated in-construct
+DFM-0104,"Implemented, not claimed",Not present,Mentioned only,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0105,Claimed and evaluated in-construct,Not present,Mentioned only,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0106,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0107,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,"Claimed, without in-construct evaluation"
+DFM-0108,"Claimed, without in-construct evaluation","Claimed, without in-construct evaluation",Mentioned only,Not present,Not present,Not present,Not present,Mentioned only,Claimed and evaluated in-construct,Not present
+DFM-0109,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0110,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0111,Claimed and evaluated in-construct,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0112,Not present,Not present,Not present,Mentioned only,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0113,Claimed and evaluated in-construct,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0114,Claimed and evaluated in-construct,Not present,Not present,Mentioned only,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0115,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0116,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0117,"Claimed, without in-construct evaluation",Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0118,Claimed and evaluated in-construct,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Claimed and evaluated in-construct
+DFM-0119,Claimed and evaluated in-construct,Not present,Mentioned only,Not present,Not present,Not present,Not present,Not present,Mentioned only,Claimed and evaluated in-construct
+DFM-0120,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0121,Claimed and evaluated in-construct,"Claimed, without in-construct evaluation",Mentioned only,Not present,Not present,Not present,Not present,Not present,Mentioned only,Claimed and evaluated in-construct
+DFM-0122,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0123,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0124,Claimed and evaluated in-construct,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Mentioned only,Claimed and evaluated in-construct
+DFM-0125,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0126,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0127,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0128,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0129,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0130,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0131,"Claimed, without in-construct evaluation",Not present,Mentioned only,Not present,Not present,Not present,Not present,Not present,Not present,"Claimed, without in-construct evaluation"
+DFM-0132,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0133,"Claimed, without in-construct evaluation","Claimed, without in-construct evaluation",Not present,"Claimed, without in-construct evaluation",Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0134,Not present,Not present,Not present,Not present,Not present,Not present,Mentioned only,Not present,Not present,Not present
+DFM-0135,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0136,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,"Claimed, without in-construct evaluation"
+DFM-0137,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0138,Claimed and evaluated in-construct,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0139,Claimed and evaluated in-construct,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Mentioned only,Not present
+DFM-0140,"Claimed, without in-construct evaluation",Not present,Mentioned only,Not present,Not present,Not present,Not present,Not present,Mentioned only,Claimed and evaluated in-construct
+DFM-0141,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0142,Claimed and evaluated in-construct,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0143,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0144,Claimed and evaluated in-construct,"Claimed, without in-construct evaluation","Claimed, without in-construct evaluation",Mentioned only,Mentioned only,Mentioned only,Not present,Not present,"Claimed, without in-construct evaluation",Mentioned only
+DFM-0145,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Mentioned only,Not present
+DFM-0146,Not present,Not present,Not present,Mentioned only,Claimed and evaluated in-construct,Not present,Not present,Not present,Mentioned only,Not present
+DFM-0147,Mentioned only,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0148,Not present,Not present,Not present,Not present,Not present,Not present,Not present,"Implemented, not claimed",Not present,Not present
+DFM-0149,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0150,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0151,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Claimed and evaluated in-construct,Not present,Not present
+DFM-0152,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0153,Not present,Not present,Not present,Not present,Mentioned only,Not present,Not present,Not present,Not present,Not present
+DFM-0154,Mentioned only,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0155,Not present,Claimed and evaluated in-construct,Mentioned only,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0156,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0157,Not present,Not present,Not present,Mentioned only,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0158,Mentioned only,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0159,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0160,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0161,"Claimed, without in-construct evaluation",Mentioned only,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0162,Claimed and evaluated in-construct,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0163,"Implemented, not claimed",Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0164,Claimed and evaluated in-construct,Not present,Not present,Mentioned only,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0165,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0166,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0167,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0168,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0169,Not present,Mentioned only,Not present,Not present,"Claimed, without in-construct evaluation",Not present,Not present,Not present,Not present,Not present
+DFM-0170,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0171,Not present,Not present,Mentioned only,Mentioned only,Mentioned only,Not present,Not present,Not present,Mentioned only,Not present
+DFM-0172,Mentioned only,"Claimed, without in-construct evaluation","Claimed, without in-construct evaluation",Not present,Not present,Not present,Not present,Not present,Not present,Mentioned only
+DFM-0173,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0174,Claimed and evaluated in-construct,Not present,"Claimed, without in-construct evaluation",Not present,Not present,Not present,Not present,"Claimed, without in-construct evaluation",Mentioned only,Not present
+DFM-0175,Not present,Not present,Not present,Not present,Mentioned only,Not present,Not present,Not present,Not present,Not present
+DFM-0176,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0177,Not present,Mentioned only,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0178,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0179,"Claimed, without in-construct evaluation",Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0180,"Implemented, not claimed",Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0181,Claimed and evaluated in-construct,Mentioned only,Not present,Not present,Not present,Not present,Mentioned only,Not present,Not present,Not present
+DFM-0182,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0183,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0184,"Implemented, not claimed",Not present,Mentioned only,Not present,Not present,Not present,Not present,Not present,Mentioned only,Not present
+DFM-0185,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0186,Mentioned only,"Claimed, without in-construct evaluation",Mentioned only,Not present,Not present,Not present,Not present,Not present,Mentioned only,Not present
+DFM-0187,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0188,Claimed and evaluated in-construct,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0189,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0190,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0191,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0192,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0193,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0194,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0195,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0196,Claimed and evaluated in-construct,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0197,Not present,"Claimed, without in-construct evaluation",Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0198,Not present,"Claimed, without in-construct evaluation",Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0199,"Claimed, without in-construct evaluation","Claimed, without in-construct evaluation",Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0200,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0201,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Mentioned only,Not present
+DFM-0202,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0203,"Claimed, without in-construct evaluation",Not present,Not present,Mentioned only,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0204,Claimed and evaluated in-construct,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0205,Not present,Not present,Not present,Not present,Not present,Mentioned only,Not present,"Implemented, not claimed",Not present,Not present
+DFM-0206,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0207,Not present,Not present,Not present,Not present,Not present,Not present,Mentioned only,Not present,Not present,Not present
+DFM-0208,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Mentioned only,Not present,Not present
+DFM-0209,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0210,Not present,Not present,Not present,Not present,Mentioned only,Not present,Not present,Not present,Mentioned only,Not present
+DFM-0211,"Claimed, without in-construct evaluation","Implemented, not claimed","Claimed, without in-construct evaluation","Implemented, not claimed",Mentioned only,Claimed and evaluated in-construct,Not present,Not present,Not present,Mentioned only
+DFM-0212,"Claimed, without in-construct evaluation","Claimed, without in-construct evaluation",Not present,Mentioned only,Not present,Not present,Not present,Not present,"Claimed, without in-construct evaluation",Not present
+DFM-0213,Mentioned only,Not present,Not present,Claimed and evaluated in-construct,Claimed and evaluated in-construct,Not present,Not present,Not present,Not present,Mentioned only
+DFM-0214,Not present,Not present,Not present,"Claimed, without in-construct evaluation",Not present,Not present,Not present,Not present,"Claimed, without in-construct evaluation",Not present
+DFM-0215,Mentioned only,"Claimed, without in-construct evaluation",Not present,Not present,Not present,Not present,Not present,Not present,Not present,"Claimed, without in-construct evaluation"
+DFM-0216,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0217,"Implemented, not claimed","Claimed, without in-construct evaluation",Not present,Not present,Not present,Not present,Not present,Not present,"Claimed, without in-construct evaluation",Not present
+DFM-0218,"Implemented, not claimed",Not present,Not present,Not present,Not present,Not present,"Implemented, not claimed","Claimed, without in-construct evaluation",Claimed and evaluated in-construct,Not present
+DFM-0219,"Implemented, not claimed","Claimed, without in-construct evaluation",Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0220,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0221,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,"Claimed, without in-construct evaluation"
+DFM-0222,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0223,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0224,"Implemented, not claimed","Claimed, without in-construct evaluation",Not present,Not present,Not present,Not present,Mentioned only,Not present,"Claimed, without in-construct evaluation",Not present
+DFM-0225,"Claimed, without in-construct evaluation",Not present,Not present,"Implemented, not claimed","Claimed, without in-construct evaluation",Not present,Claimed and evaluated in-construct,Claimed and evaluated in-construct,"Claimed, without in-construct evaluation",Not present
+DFM-0226,Not present,Not present,Not present,Not present,Not present,Not present,"Claimed, without in-construct evaluation","Implemented, not claimed",Not present,Not present
+DFM-0227,"Claimed, without in-construct evaluation","Claimed, without in-construct evaluation","Claimed, without in-construct evaluation",Mentioned only,Not present,Not present,Not present,Not present,Mentioned only,"Claimed, without in-construct evaluation"
+DFM-0228,Claimed and evaluated in-construct,"Claimed, without in-construct evaluation","Claimed, without in-construct evaluation",Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0229,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0230,Claimed and evaluated in-construct,Mentioned only,Not present,"Claimed, without in-construct evaluation",Not present,Not present,Not present,Not present,Mentioned only,Not present
+DFM-0231,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0232,Not present,Not present,Not present,Mentioned only,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0233,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0234,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0235,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0236,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0237,"Implemented, not claimed",Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0238,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0239,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0240,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0241,"Claimed, without in-construct evaluation","Claimed, without in-construct evaluation",Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0242,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0243,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Mentioned only
+DFM-0244,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0245,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0246,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0247,Not present,Not present,Not present,Mentioned only,Mentioned only,Not present,Not present,Not present,Mentioned only,Not present
+DFM-0248,Claimed and evaluated in-construct,Not present,Mentioned only,Not present,Not present,Not present,Not present,Not present,Mentioned only,Not present
+DFM-0249,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0250,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0251,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0252,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0253,"Implemented, not claimed",Not present,Not present,Mentioned only,Mentioned only,Mentioned only,Mentioned only,Claimed and evaluated in-construct,Mentioned only,Not present
+DFM-0254,Claimed and evaluated in-construct,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Mentioned only,Not present
+DFM-0255,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0256,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0257,"Implemented, not claimed","Claimed, without in-construct evaluation",Mentioned only,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0258,"Claimed, without in-construct evaluation","Claimed, without in-construct evaluation",Not present,Not present,Not present,Not present,Not present,Not present,Not present,"Claimed, without in-construct evaluation"
+DFM-0259,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Claimed and evaluated in-construct,Not present,Not present
+DFM-0260,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0261,Claimed and evaluated in-construct,Not present,Mentioned only,Mentioned only,Not present,"Claimed, without in-construct evaluation",Not present,Not present,Not present,Not present
+DFM-0262,"Claimed, without in-construct evaluation",Not present,"Claimed, without in-construct evaluation",Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0263,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0264,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0265,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0266,Claimed and evaluated in-construct,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0267,Not present,Not present,Not present,Claimed and evaluated in-construct,"Claimed, without in-construct evaluation",Not present,Not present,Not present,Not present,Not present
+DFM-0268,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0269,Claimed and evaluated in-construct,"Claimed, without in-construct evaluation","Claimed, without in-construct evaluation",Not present,Not present,Not present,Not present,Not present,"Claimed, without in-construct evaluation",Not present
+DFM-0270,Not present,Not present,Not present,Not present,Not present,Not present,Mentioned only,Not present,Mentioned only,Not present
+DFM-0271,Not present,Not present,Not present,Not present,Not present,Not present,Claimed and evaluated in-construct,Claimed and evaluated in-construct,Not present,Not present
+DFM-0272,Mentioned only,Not present,Not present,"Implemented, not claimed",Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0273,Claimed and evaluated in-construct,Not present,Not present,Mentioned only,Not present,Not present,Not present,Not present,Not present,Claimed and evaluated in-construct
+DFM-0274,Claimed and evaluated in-construct,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0275,"Claimed, without in-construct evaluation",Not present,Mentioned only,Not present,Not present,"Implemented, not claimed",Claimed and evaluated in-construct,"Implemented, not claimed",Not present,Not present
+DFM-0276,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0277,Claimed and evaluated in-construct,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0278,Not present,Not present,Not present,Mentioned only,Claimed and evaluated in-construct,Not present,Not present,"Implemented, not claimed",Not present,Not present
+DFM-0279,Claimed and evaluated in-construct,"Claimed, without in-construct evaluation",Not present,Not present,Not present,Not present,Not present,Not present,Not present,Claimed and evaluated in-construct
+DFM-0280,Not present,Not present,Not present,Mentioned only,Not present,Not present,Not present,Not present,Mentioned only,Not present
+DFM-0281,Mentioned only,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0282,Claimed and evaluated in-construct,Not present,"Claimed, without in-construct evaluation",Not present,Not present,Not present,Not present,Not present,Mentioned only,Claimed and evaluated in-construct
+DFM-0283,Claimed and evaluated in-construct,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Claimed and evaluated in-construct
+DFM-0284,Claimed and evaluated in-construct,Mentioned only,Claimed and evaluated in-construct,Not present,Not present,Not present,Not present,Not present,Mentioned only,Not present
+DFM-0285,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0286,Not present,Not present,Not present,Claimed and evaluated in-construct,Claimed and evaluated in-construct,Claimed and evaluated in-construct,Not present,Not present,Not present,Not present
+DFM-0287,Mentioned only,Not present,Mentioned only,Mentioned only,Not present,Not present,Not present,Claimed and evaluated in-construct,Mentioned only,Not present
+DFM-0288,Claimed and evaluated in-construct,Mentioned only,Mentioned only,Not present,Not present,Not present,Not present,Not present,Not present,Claimed and evaluated in-construct
+DFM-0289,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0290,Mentioned only,Not present,Mentioned only,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0291,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0292,Claimed and evaluated in-construct,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Mentioned only,Not present
+DFM-0293,"Claimed, without in-construct evaluation","Claimed, without in-construct evaluation","Claimed, without in-construct evaluation","Implemented, not claimed",Not present,Not present,Not present,Claimed and evaluated in-construct,"Claimed, without in-construct evaluation",Not present
+DFM-0294,Claimed and evaluated in-construct,"Claimed, without in-construct evaluation",Not present,Not present,Not present,Not present,Not present,Not present,Mentioned only,Claimed and evaluated in-construct
+DFM-0295,"Claimed, without in-construct evaluation",Not present,Not present,Not present,Not present,Not present,Not present,Not present,Mentioned only,Not present
+DFM-0296,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0297,"Claimed, without in-construct evaluation",Not present,Not present,Not present,Mentioned only,Not present,Not present,Mentioned only,Not present,Not present
+DFM-0298,Claimed and evaluated in-construct,"Claimed, without in-construct evaluation",Claimed and evaluated in-construct,Claimed and evaluated in-construct,"Claimed, without in-construct evaluation",Not present,Not present,Not present,Mentioned only,Not present
+DFM-0299,"Implemented, not claimed",Claimed and evaluated in-construct,Mentioned only,Not present,Not present,Not present,Not present,Not present,Mentioned only,Not present
+DFM-0300,Not present,Not present,Mentioned only,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0301,Not present,Claimed and evaluated in-construct,Not present,Not present,"Claimed, without in-construct evaluation",Not present,Not present,Not present,Mentioned only,Claimed and evaluated in-construct
+DFM-0302,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0303,Claimed and evaluated in-construct,"Claimed, without in-construct evaluation","Claimed, without in-construct evaluation",Not present,"Claimed, without in-construct evaluation",Not present,Not present,"Implemented, not claimed",Mentioned only,Mentioned only
+DFM-0304,"Implemented, not claimed","Claimed, without in-construct evaluation",Not present,Not present,Not present,Not present,Not present,Not present,Mentioned only,"Claimed, without in-construct evaluation"
+DFM-0305,Claimed and evaluated in-construct,Mentioned only,"Implemented, not claimed",Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0306,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0307,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0308,Mentioned only,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Mentioned only,Not present
+DFM-0309,Claimed and evaluated in-construct,Mentioned only,Mentioned only,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0310,Claimed and evaluated in-construct,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0311,Claimed and evaluated in-construct,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Mentioned only,Not present
+DFM-0312,"Claimed, without in-construct evaluation",Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0313,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0314,Claimed and evaluated in-construct,Not present,"Claimed, without in-construct evaluation",Not present,Not present,Not present,Not present,Not present,Not present,Claimed and evaluated in-construct
+DFM-0315,Claimed and evaluated in-construct,Mentioned only,Claimed and evaluated in-construct,Mentioned only,Not present,Not present,Not present,Not present,Not present,Not present
+DFM-0316,Mentioned only,Not present,"Claimed, without in-construct evaluation",Not present,Not present,Not present,Not present,Mentioned only,Not present,Mentioned only
+DFM-0317,Not present,Not present,Not present,Not present,"Claimed, without in-construct evaluation",Not present,Not present,Not present,Not present,Not present
+DFM-0318,Claimed and evaluated in-construct,Not present,Not present,Mentioned only,Not present,"Claimed, without in-construct evaluation",Not present,Not present,Mentioned only,Not present
+DFM-0319,Claimed and evaluated in-construct,"Claimed, without in-construct evaluation","Implemented, not claimed",Not present,Not present,Not present,Mentioned only,Mentioned only,Not present,"Measured, not claimed"
+DFM-0320,Mentioned only,"Claimed, without in-construct evaluation",Not present,Mentioned only,Mentioned only,Not present,Not present,Not present,"Claimed, without in-construct evaluation",Not present
+DFM-0321,Claimed and evaluated in-construct,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Mentioned only,Claimed and evaluated in-construct
+DFM-0322,"Claimed, without in-construct evaluation",Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present,Not present

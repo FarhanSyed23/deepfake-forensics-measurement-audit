@@ -1,0 +1,11 @@
+controlled_exclusion_reason,reader_label,SCOPUS,SUPPLEMENTAL,OTHER_METHODS,total
+classic_detector_background_only,Conventional detector; pretrained backbone only as background,19,19,24,62
+not_deepfake_forensics,Not deepfake / synthetic-media forensics,26,4,3,33
+no_foundation_model_component,Foundation-model component not material to the forensic analysis,15,0,3,18
+fm_used_only_for_data_construction,Foundation model used only to construct data,4,2,7,13
+fm_comparator_only,Foundation model only as comparator / baseline,5,3,4,12
+other_specify,"Other (archival proposal without a substantive executed evaluation, or non-research item)",4,2,3,9
+text_only_misinformation,Text-only misinformation,2,1,2,5
+ooc_no_synthetic_media,Out-of-context media without synthetic content,2,0,0,2
+audio_only_out_of_scope,Standalone audio (out of scope),0,1,0,1
+provenance_only,Provenance / proactive defence only,1,0,0,1

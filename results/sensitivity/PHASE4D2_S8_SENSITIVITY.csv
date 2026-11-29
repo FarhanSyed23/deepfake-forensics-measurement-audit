@@ -1,0 +1,49 @@
+scenario,change,metric,n_studies,denominator,pct,delta_n,delta_pp,material_change,source
+S0_BASELINE_AUTHORITATIVE,none (authoritative),Evidence Grounding: Not present,187,322,58.07,0,0.0,False,Phase 3C sensitivity CSV
+S0_BASELINE_AUTHORITATIVE,none (authoritative),Evidence Grounding: Mentioned only,24,322,7.45,0,0.0,False,Phase 3C sensitivity CSV
+S0_BASELINE_AUTHORITATIVE,none (authoritative),"Evidence Grounding: Implemented, not claimed",18,322,5.59,0,0.0,False,Phase 3C sensitivity CSV
+S0_BASELINE_AUTHORITATIVE,none (authoritative),"Evidence Grounding: Claimed, without in-construct evaluation",33,322,10.25,0,0.0,False,Phase 3C sensitivity CSV
+S0_BASELINE_AUTHORITATIVE,none (authoritative),"Evidence Grounding: Measured, not claimed",0,322,0.0,0,0.0,False,Phase 3C sensitivity CSV
+S0_BASELINE_AUTHORITATIVE,none (authoritative),Evidence Grounding: Claimed and evaluated in-construct,60,322,18.63,0,0.0,False,Phase 3C sensitivity CSV
+S0_BASELINE_AUTHORITATIVE,none (authoritative),Evidence Grounding: Independently verified,0,322,0.0,0,0.0,False,Phase 3C sensitivity CSV
+S0_BASELINE_AUTHORITATIVE,none (authoritative),Evidence Grounding: any state other than Not present,135,322,41.93,0,0.0,False,Phase 3C sensitivity CSV
+S0_BASELINE_AUTHORITATIVE,none (authoritative),Studies with any property present,184,322,57.14,0,0.0,False,Phase 3C sensitivity CSV
+S0_BASELINE_AUTHORITATIVE,none (authoritative),Studies with all ten properties Not present,138,322,42.86,0,0.0,False,Phase 3C sensitivity CSV
+S0_BASELINE_AUTHORITATIVE,none (authoritative),Studies with zero property records (invariant),117,322,36.34,0,0.0,False,Phase 3C sensitivity CSV
+S0_BASELINE_AUTHORITATIVE,none (authoritative),Studies claiming Evidence Grounding (invariant),93,322,28.88,0,0.0,False,Phase 3C sensitivity CSV
+S1_DFM0035_F01_MO,DFM-0035 F01 -> PROPERTY_MENTIONED_ONLY,Evidence Grounding: Not present,186,322,57.76,-1,-0.311,False,Phase 3C sensitivity CSV
+S1_DFM0035_F01_MO,DFM-0035 F01 -> PROPERTY_MENTIONED_ONLY,Evidence Grounding: Mentioned only,25,322,7.76,1,0.311,False,Phase 3C sensitivity CSV
+S1_DFM0035_F01_MO,DFM-0035 F01 -> PROPERTY_MENTIONED_ONLY,"Evidence Grounding: Implemented, not claimed",18,322,5.59,0,0.0,False,Phase 3C sensitivity CSV
+S1_DFM0035_F01_MO,DFM-0035 F01 -> PROPERTY_MENTIONED_ONLY,"Evidence Grounding: Claimed, without in-construct evaluation",33,322,10.25,0,0.0,False,Phase 3C sensitivity CSV
+S1_DFM0035_F01_MO,DFM-0035 F01 -> PROPERTY_MENTIONED_ONLY,"Evidence Grounding: Measured, not claimed",0,322,0.0,0,0.0,False,Phase 3C sensitivity CSV
+S1_DFM0035_F01_MO,DFM-0035 F01 -> PROPERTY_MENTIONED_ONLY,Evidence Grounding: Claimed and evaluated in-construct,60,322,18.63,0,0.0,False,Phase 3C sensitivity CSV
+S1_DFM0035_F01_MO,DFM-0035 F01 -> PROPERTY_MENTIONED_ONLY,Evidence Grounding: Independently verified,0,322,0.0,0,0.0,False,Phase 3C sensitivity CSV
+S1_DFM0035_F01_MO,DFM-0035 F01 -> PROPERTY_MENTIONED_ONLY,Evidence Grounding: any state other than Not present,136,322,42.24,1,0.311,False,Phase 3C sensitivity CSV
+S1_DFM0035_F01_MO,DFM-0035 F01 -> PROPERTY_MENTIONED_ONLY,Studies with any property present,185,322,57.45,1,0.311,False,Phase 3C sensitivity CSV
+S1_DFM0035_F01_MO,DFM-0035 F01 -> PROPERTY_MENTIONED_ONLY,Studies with all ten properties Not present,137,322,42.55,-1,-0.311,False,Phase 3C sensitivity CSV
+S1_DFM0035_F01_MO,DFM-0035 F01 -> PROPERTY_MENTIONED_ONLY,Studies with zero property records (invariant),117,322,36.34,0,0.0,False,Phase 3C sensitivity CSV
+S1_DFM0035_F01_MO,DFM-0035 F01 -> PROPERTY_MENTIONED_ONLY,Studies claiming Evidence Grounding (invariant),93,322,28.88,0,0.0,False,Phase 3C sensitivity CSV
+S2_DFM0168_F01_MO,DFM-0168 F01 -> PROPERTY_MENTIONED_ONLY,Evidence Grounding: Not present,186,322,57.76,-1,-0.311,False,Phase 3C sensitivity CSV
+S2_DFM0168_F01_MO,DFM-0168 F01 -> PROPERTY_MENTIONED_ONLY,Evidence Grounding: Mentioned only,25,322,7.76,1,0.311,False,Phase 3C sensitivity CSV
+S2_DFM0168_F01_MO,DFM-0168 F01 -> PROPERTY_MENTIONED_ONLY,"Evidence Grounding: Implemented, not claimed",18,322,5.59,0,0.0,False,Phase 3C sensitivity CSV
+S2_DFM0168_F01_MO,DFM-0168 F01 -> PROPERTY_MENTIONED_ONLY,"Evidence Grounding: Claimed, without in-construct evaluation",33,322,10.25,0,0.0,False,Phase 3C sensitivity CSV
+S2_DFM0168_F01_MO,DFM-0168 F01 -> PROPERTY_MENTIONED_ONLY,"Evidence Grounding: Measured, not claimed",0,322,0.0,0,0.0,False,Phase 3C sensitivity CSV
+S2_DFM0168_F01_MO,DFM-0168 F01 -> PROPERTY_MENTIONED_ONLY,Evidence Grounding: Claimed and evaluated in-construct,60,322,18.63,0,0.0,False,Phase 3C sensitivity CSV
+S2_DFM0168_F01_MO,DFM-0168 F01 -> PROPERTY_MENTIONED_ONLY,Evidence Grounding: Independently verified,0,322,0.0,0,0.0,False,Phase 3C sensitivity CSV
+S2_DFM0168_F01_MO,DFM-0168 F01 -> PROPERTY_MENTIONED_ONLY,Evidence Grounding: any state other than Not present,136,322,42.24,1,0.311,False,Phase 3C sensitivity CSV
+S2_DFM0168_F01_MO,DFM-0168 F01 -> PROPERTY_MENTIONED_ONLY,Studies with any property present,185,322,57.45,1,0.311,False,Phase 3C sensitivity CSV
+S2_DFM0168_F01_MO,DFM-0168 F01 -> PROPERTY_MENTIONED_ONLY,Studies with all ten properties Not present,137,322,42.55,-1,-0.311,False,Phase 3C sensitivity CSV
+S2_DFM0168_F01_MO,DFM-0168 F01 -> PROPERTY_MENTIONED_ONLY,Studies with zero property records (invariant),117,322,36.34,0,0.0,False,Phase 3C sensitivity CSV
+S2_DFM0168_F01_MO,DFM-0168 F01 -> PROPERTY_MENTIONED_ONLY,Studies claiming Evidence Grounding (invariant),93,322,28.88,0,0.0,False,Phase 3C sensitivity CSV
+S3_BOTH_F01_MO,DFM-0035 F01 -> PROPERTY_MENTIONED_ONLY; DFM-0168 F01 -> PROPERTY_MENTIONED_ONLY,Evidence Grounding: Not present,185,322,57.45,-2,-0.621,False,Phase 3C sensitivity CSV
+S3_BOTH_F01_MO,DFM-0035 F01 -> PROPERTY_MENTIONED_ONLY; DFM-0168 F01 -> PROPERTY_MENTIONED_ONLY,Evidence Grounding: Mentioned only,26,322,8.07,2,0.621,False,Phase 3C sensitivity CSV
+S3_BOTH_F01_MO,DFM-0035 F01 -> PROPERTY_MENTIONED_ONLY; DFM-0168 F01 -> PROPERTY_MENTIONED_ONLY,"Evidence Grounding: Implemented, not claimed",18,322,5.59,0,0.0,False,Phase 3C sensitivity CSV
+S3_BOTH_F01_MO,DFM-0035 F01 -> PROPERTY_MENTIONED_ONLY; DFM-0168 F01 -> PROPERTY_MENTIONED_ONLY,"Evidence Grounding: Claimed, without in-construct evaluation",33,322,10.25,0,0.0,False,Phase 3C sensitivity CSV
+S3_BOTH_F01_MO,DFM-0035 F01 -> PROPERTY_MENTIONED_ONLY; DFM-0168 F01 -> PROPERTY_MENTIONED_ONLY,"Evidence Grounding: Measured, not claimed",0,322,0.0,0,0.0,False,Phase 3C sensitivity CSV
+S3_BOTH_F01_MO,DFM-0035 F01 -> PROPERTY_MENTIONED_ONLY; DFM-0168 F01 -> PROPERTY_MENTIONED_ONLY,Evidence Grounding: Claimed and evaluated in-construct,60,322,18.63,0,0.0,False,Phase 3C sensitivity CSV
+S3_BOTH_F01_MO,DFM-0035 F01 -> PROPERTY_MENTIONED_ONLY; DFM-0168 F01 -> PROPERTY_MENTIONED_ONLY,Evidence Grounding: Independently verified,0,322,0.0,0,0.0,False,Phase 3C sensitivity CSV
+S3_BOTH_F01_MO,DFM-0035 F01 -> PROPERTY_MENTIONED_ONLY; DFM-0168 F01 -> PROPERTY_MENTIONED_ONLY,Evidence Grounding: any state other than Not present,137,322,42.55,2,0.621,False,Phase 3C sensitivity CSV
+S3_BOTH_F01_MO,DFM-0035 F01 -> PROPERTY_MENTIONED_ONLY; DFM-0168 F01 -> PROPERTY_MENTIONED_ONLY,Studies with any property present,186,322,57.76,2,0.621,False,Phase 3C sensitivity CSV
+S3_BOTH_F01_MO,DFM-0035 F01 -> PROPERTY_MENTIONED_ONLY; DFM-0168 F01 -> PROPERTY_MENTIONED_ONLY,Studies with all ten properties Not present,136,322,42.24,-2,-0.621,False,Phase 3C sensitivity CSV
+S3_BOTH_F01_MO,DFM-0035 F01 -> PROPERTY_MENTIONED_ONLY; DFM-0168 F01 -> PROPERTY_MENTIONED_ONLY,Studies with zero property records (invariant),117,322,36.34,0,0.0,False,Phase 3C sensitivity CSV
+S3_BOTH_F01_MO,DFM-0035 F01 -> PROPERTY_MENTIONED_ONLY; DFM-0168 F01 -> PROPERTY_MENTIONED_ONLY,Studies claiming Evidence Grounding (invariant),93,322,28.88,0,0.0,False,Phase 3C sensitivity CSV

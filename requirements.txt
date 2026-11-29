@@ -1,0 +1,4 @@
+# Python >= 3.8.
+# The numerical reproduction (python run_analysis.py --no-figures) uses only the Python standard library.
+# Figure regeneration needs matplotlib. The release was tested with this version (see docs/REPRODUCIBILITY_SCOPE.md):
+matplotlib==3.7.5

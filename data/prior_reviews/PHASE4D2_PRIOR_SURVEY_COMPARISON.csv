@@ -1,0 +1,16 @@
+prior_review,literature_scope_as_recorded,foundation_model_focus,explanation_focus,primary_organising_unit,study_level_claim_to_measurement_audit,competitor_id,source
+Hou et al. (2026),March 2026 (PDF),yes,yes,Vision and language evidence types for AI-generated video; representative methods and benchmarks,Not performed,C01,Phase 4C-4 comparison table; 02_competitors.csv C01
+Qian et al. (2025),not stated,partial,yes,"Explanation techniques (trace-based, model-based, natural-language)",Not performed,C02,Phase 4C-4 comparison table; 02_competitors.csv C02
+Mahara and Rishe (2026),not stated,partial,partial,Image-detection paradigms,Not performed,C06,Phase 4C-4 comparison table; 02_competitors.csv C06
+Momin et al. (2025),not stated,no,yes,Post-hoc and model-based XAI methods by modality,Not performed,C07,Phase 4C-4 comparison table; 02_competitors.csv C07
+Wang et al. (2024),not stated,no,yes,"Reliability challenges (transferability, interpretability, robustness); own experiments",Not performed,C08,Phase 4C-4 comparison table; 02_competitors.csv C08
+Nguyen-Le et al. (2026),not stated,partial,no,Detection methods across modalities; own generalisation and robustness experiments,Not performed,C11,Phase 4C-4 comparison table; 02_competitors.csv C11
+Peng et al. (2026),"through October 2025 (section 1: reviews progress ""as of October 2025"")",yes,yes,Large-model detection by architecture; datasets,Not performed,C13,Phase 4C-4 comparison table; 02_competitors.csv C13
+Khaliq and Montanelli (2026),not stated,yes,unclear,Large vision-language models for detection,Not performed,C14,Phase 4C-4 comparison table; 02_competitors.csv C14
+van Lierop et al. (2026),"2022-01-01 to 2025-06-01 (Scopus, IEEE, ACM plus Google Scholar)",partial,partial,Detection studies by feature and classifier type; evaluation practice,Not performed,C15,Phase 4C-4 comparison table; 02_competitors.csv C15
+Xie et al. (2026),not stated,partial,partial,Detection taxonomy (cue-based vs data-driven); own benchmark,Not performed,C16,Phase 4C-4 comparison table; 02_competitors.csv C16
+Raza et al. (2026),not stated,yes,partial,Detection paradigms; audit of 13 benchmarks,Not performed,C18,Phase 4C-4 comparison table; 02_competitors.csv C18
+Croitoru et al. (2026),not stated (reference list reaches 2025),no,no,Generation and detection taxonomies; datasets; own out-of-distribution benchmark,Not performed,C19,Phase 4C-4 comparison table; 02_competitors.csv C19
+"Boato et al. (2026), position paper",2026 (reviews four early agentic forensic systems),yes,yes,Requirements for forensic agents,Not performed,,Phase 4C-4 comparison table; 02_competitors.csv 
+Xu et al. (2025a),not stated,partial,partial,Method families per modality (External/Internal detection),Not performed,C22,Phase 4C-4 comparison table; 02_competitors.csv C22
+Rana et al. (2022),"112 articles, 2018–2020 (as described in §2.1 from the verified abstract)",NOT_CODED,NOT_CODED,"Detection methods grouped into deep learning-based, classical machine-learning, statistical and blockchain-based techniques (as described in §2.1)",NOT_CODED,(not in the competitor audit),Phase 4C-4 related-work trace RW02 (Crossref record; OpenAlex abstract); not coded in 02_competitors.csv

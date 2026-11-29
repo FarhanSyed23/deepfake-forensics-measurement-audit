@@ -1,0 +1,12 @@
+row_code,row_label,short_label,studies_claiming,studies_in_construct_evaluation,studies_directly_aligned_evaluation,low_n_property_le14_claiming,unit,denominator_context,source
+F01-LOC,Evidence Grounding — localisation-based,Evidence Grounding — localisation,56,44,40,NO,studies,322 reviewed studies; subset counts nested (directly aligned within in-construct within claiming),T15 F01_LOCALIZATION_EVIDENCE
+F01-RAT,Evidence Grounding — rationale-based,Evidence Grounding — rationale,51,23,0,NO,studies,322 reviewed studies; subset counts nested (directly aligned within in-construct within claiming),T15 F01_RATIONALE_EVIDENCE
+F02,Explanation–Decision Faithfulness,Explanation–Decision Faithfulness,42,3,0,NO,studies,322 reviewed studies; subset counts nested (directly aligned within in-construct within claiming),Phase 3C FIG02 data / T02 F02
+F03,Unsupported Explanatory Content,Unsupported Explanatory Content,21,3,0,NO,studies,322 reviewed studies; subset counts nested (directly aligned within in-construct within claiming),Phase 3C FIG02 data / T02 F03
+F04,Predictive Uncertainty,Predictive Uncertainty,7,4,1,YES,studies,322 reviewed studies; subset counts nested (directly aligned within in-construct within claiming),Phase 3C FIG02 data / T02 F04
+F05,Probability Calibration,Probability Calibration,12,4,2,YES,studies,322 reviewed studies; subset counts nested (directly aligned within in-construct within claiming),Phase 3C FIG02 data / T02 F05
+F06,Abstention and Selective Prediction,Abstention & Selective Prediction,5,2,1,YES,studies,322 reviewed studies; subset counts nested (directly aligned within in-construct within claiming),Phase 3C FIG02 data / T02 F06
+F07,External Verification,External Verification,7,4,0,YES,studies,322 reviewed studies; subset counts nested (directly aligned within in-construct within claiming),Phase 3C FIG02 data / T02 F07
+F08,Retrieval- and Tool-Supported Evidence Use,Retrieval/Tool Evidence Use,12,9,0,YES,studies,322 reviewed studies; subset counts nested (directly aligned within in-construct within claiming),Phase 3C FIG02 data / T02 F08
+F09,Human Auditability and Escalation,Human Auditability & Escalation,14,4,1,YES,studies,322 reviewed studies; subset counts nested (directly aligned within in-construct within claiming),Phase 3C FIG02 data / T02 F09
+F10,Explanation and Evidence Robustness Under Shift,Explanation/Evidence Robustness Under Shift,28,18,4,NO,studies,322 reviewed studies; subset counts nested (directly aligned within in-construct within claiming),Phase 3C FIG02 data / T02 F10
