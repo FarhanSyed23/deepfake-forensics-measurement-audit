@@ -1,6 +1,6 @@
 # Licensing and redistribution status
 
-**Status: no licence has been applied.** The authors have not yet chosen a licence for the data, the documentation or the code. Until a `LICENSE` file is added, no reuse rights are granted beyond those provided by law and by the hosting platform's terms of service. Please contact the corresponding author for any other reuse.
+**Status: license choice and authorization for original research materials confirmed by the corresponding author.** MIT and CC BY 4.0 notices apply only to rights held by their licensors, as described in `LICENSE.md`. This is a private staging copy; third-party redistribution and access-context clearance remain pending.
 
 ## What the release contains
 
@@ -35,9 +35,9 @@ Two of the 32 Supplementary Material data files differ from the submitted supple
 | `methodology/search_strategies/PHASE4D2_SEARCH_STRATEGIES.csv` | Removed an institutional IP address, a Cloudflare reference number and an institutional library customer ID from access-context notes. V1.1: the same original values were also removed from `docs/SOURCE_TO_RELEASE_INVENTORY.csv`, where V1 had recorded them in its change log. |
 | `methodology/novelty_audit/NOVELTY_AUDIT_REPORT.md` | Omitted an unconfirmed identification of the authors of an anonymous journal submission. Reworded a contrast ("not human-adjudicated claim records") that could be read as implying human adjudication in this review. |
 
-## Items for the authors to confirm before a licence is applied
+## Items to resolve before public release
 
-1. **Choice of licence.** A data and documentation licence, and a code licence.
+1. **Licence scope.** MIT for original executable software and CC BY 4.0 for original analytical data and documentation. Third-party material is excluded; confirm the software copyright-holder designation before public release.
 2. **Bibliographic records from database exports.** Whether redistributing titles and identifiers taken from database exports is consistent with the institutional subscription terms. This applies to:
    - `data/included_studies/PHASE4D2_INCLUDED_STUDIES.csv`;
    - `data/prisma/PHASE4D2_STUDIES_EXCLUDED_WITH_REASONS.csv`;
@@ -52,6 +52,6 @@ Two of the 32 Supplementary Material data files differ from the submitted supple
 5. **Process notes in the frozen records.** For example, a note "Author check before submission" in `PHASE4D2_INCLUDED_STUDIES.csv` (DFM-0211), and the first-person working style of `NOVELTY_AUDIT_REPORT.md`. These are kept as provenance. The authors may prefer to resolve the note or to exclude the memo.
 6. **Third-party files.** None are bundled. The figure code uses matplotlib, which is installed separately and is not redistributed here.
 
-## Proposed licences (V1.1, not activated)
+## Licence notices
 
-Proposed (pending rights-holder authorization): CC BY 4.0 for original data and documentation, MIT for executable software (`analysis/`, `validation/`, `visualization/`, `run_analysis.py`). Bibliographic metadata, titles, identifiers and short quotations taken from third-party works are outside the proposed scope. Draft texts and scope statement are in the separate `PROPOSED_LICENSES/` folder of the V1.1 delivery. **No `LICENSE` file is part of this release and no licence applies until the authors confirm.**
+See `LICENSE-CODE`, `LICENSE-DATA` and `LICENSE.md`. The corresponding author has confirmed authorization for the selected licences for original materials. Redistribution permission for the third-party material identified above is not established by that authorization. The repository must remain private until the outstanding clearance items are resolved.

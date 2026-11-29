@@ -274,7 +274,7 @@ These quotations are up to about 23 words each.
 
 ## Licence
 
-No licence has been applied to this release yet. The choice of licence is pending a decision by the authors (`docs/LICENSING_STATUS.md`). Until a licence file is added, no reuse rights are granted beyond those provided by law and by the hosting platform's terms of service. For any other reuse, please contact the corresponding author.
+Original executable software is licensed under MIT (`LICENSE-CODE`); original analytical data and documentation are licensed under CC BY 4.0 (`LICENSE-DATA`), to the extent of the rights held by the licensors. Third-party bibliographic metadata, quotations and other separately governed materials are excluded from these grants. See `LICENSE.md` for scope and `docs/LICENSING_STATUS.md` for redistribution status. Public release is pending clearance of third-party material.
 
 ## Reporting errors
 
@@ -284,7 +284,7 @@ Please report errors, or contest a classification, through the repository's issu
 
 Please cite these materials using the metadata in `CITATION.cff`. Once the manuscript is published, please cite it together with these materials; its citation and DOI will be added here.
 
-> Farhan, S. M., Prasad, R., Chakkour, S., Challa, S. K. R., Yella, S., and Gudla, C. *From Claim to Measurement: A Systematic Audit of Trust-Property Evaluation in Foundation-Model Deepfake Forensics. Data and reproducibility materials*, version 1.0.0, 2026. [Repository URL to be added.]
+> Farhan, S. M., Prasad, R., Chakkour, S., Challa, S. K. R., Yella, S., and Gudla, C. *From Claim to Measurement: A Systematic Audit of Trust-Property Evaluation in Foundation-Model Deepfake Forensics. Data and reproducibility materials*, version 1.0.0, 2026. https://github.com/FarhanSyed23/deepfake-forensics-measurement-audit
 
 ## Contact
 
