@@ -1,0 +1,24 @@
+
+# outputs written by run_analysis.py
+results/generated/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# local secrets; never commit credentials
+.env
+
+# PDFs: only the PRISMA flow diagram belongs in the repository (no article full texts)
+*.pdf
+!data/prisma/PHASE4D2_PRISMA_FLOW.pdf
